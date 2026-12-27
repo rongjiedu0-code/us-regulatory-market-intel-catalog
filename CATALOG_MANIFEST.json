@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-27T11:38:18.890327+00:00",
-  "total_bundles": 23,
+  "generated_at_utc": "2026-12-27T17:46:31.476523+00:00",
+  "total_bundles": 26,
   "bundles": [
     {
       "slug": "b2b-cfpb-intel",
@@ -12,6 +12,25 @@
       "zip_path": "sample_zips/b2b-cfpb-intel_sample_pack.zip",
       "zip_bytes": 57808,
       "zip_sha256": "5d555ae4929a1509cecc5271a08b565138c6ceb8f2e25760b6b416e268140e8d",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-cftc-enforcement-intel",
+      "title": "US CFTC Derivatives, Commodities & Crypto Enforcement Intelligence DB",
+      "vertical": "Banking, Private Capital & Financial Enforcement",
+      "total_records": 5877,
+      "primary_table": "enforcement_actions",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-cftc-enforcement-intel_sample_pack.zip",
+      "zip_bytes": 26929,
+      "zip_sha256": "9d42908e55488395870eec00de82813f0aab774e4390abc41f917aa9f8e498c1",
       "files": [
         "README.md",
         "PRICING_AND_LICENSE.md",
@@ -145,6 +164,25 @@
       "zip_path": "sample_zips/b2b-fda-510k-intel_sample_pack.zip",
       "zip_bytes": 37457,
       "zip_sha256": "099b86a136afa171bd523baf3d8dc324f4caf718b0785515917706cdff6f65bc",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-fda-food-recall-intel",
+      "title": "US FDA Food Safety & Enforcement Recall Intelligence DB (openFDA)",
+      "vertical": "Aviation, Auto, Consumer & Workplace Safety",
+      "total_records": 590037,
+      "primary_table": "recalls",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-fda-food-recall-intel_sample_pack.zip",
+      "zip_bytes": 49103,
+      "zip_sha256": "15f381082bfb97fc0a27aa65c33c426ac67bedc336e089ef8b917d8844f41e85",
       "files": [
         "README.md",
         "PRICING_AND_LICENSE.md",
@@ -335,6 +373,25 @@
       "zip_path": "sample_zips/b2b-nsf-sbir-intel_sample_pack.zip",
       "zip_bytes": 37239,
       "zip_sha256": "8d4bc62de8b9ddcc9fae78400ad6cc76097f335d576df1e2adb67c5d58aa25a1",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-ntsb-aviation-intel",
+      "title": "US NTSB Aviation Accidents, Incidents & OEM Safety Intelligence DB",
+      "vertical": "Aviation, Auto, Consumer & Workplace Safety",
+      "total_records": 206275,
+      "primary_table": "events",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-ntsb-aviation-intel_sample_pack.zip",
+      "zip_bytes": 18558,
+      "zip_sha256": "77c7d860959db4df0a2a80e4b63c5d6abd7fa70b573aafd25b74666b030a9b1f",
       "files": [
         "README.md",
         "PRICING_AND_LICENSE.md",

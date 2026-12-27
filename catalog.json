@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-27T11:38:18.890327+00:00",
+  "generated_at_utc": "2026-12-27T17:46:31.476523+00:00",
   "summary": {
-    "total_databases": 23,
+    "total_databases": 26,
     "total_verticals": 6,
-    "total_records": 996843,
-    "total_base_tables": 91,
-    "total_verification_checks": 46138,
-    "total_passed_checks": 46138,
+    "total_records": 1799032,
+    "total_base_tables": 109,
+    "total_verification_checks": 46181,
+    "total_passed_checks": 46181,
     "overall_pass_rate_pct": 100.0,
-    "total_primary_sources": 23,
-    "total_sample_zips": 23
+    "total_primary_sources": 26,
+    "total_sample_zips": 26
   },
   "flagship_bundles": [
     {
@@ -50,8 +50,8 @@
       "short": "Banking & Capital",
       "description": "FDIC bank Call Reports, CRE & uninsured deposit risk, SEC Form D private placements, SEC AAER accounting enforcement, CFPB consumer finance actions, and SEC Item 1.05 cyber disclosures.",
       "order": 1,
-      "db_count": 5,
-      "total_records": 98651
+      "db_count": 6,
+      "total_records": 104528
     },
     {
       "id": "trade-sanctions-privacy-environmental",
@@ -68,8 +68,8 @@
       "short": "Safety & Fleet Risk",
       "description": "FAA Airworthiness Directives & fleet compliance costs, NHTSA deduplicated vehicle recalls & OTA remedies, CPSC consumer recalls & retailer links, and OSHA severe injury intelligence.",
       "order": 3,
-      "db_count": 4,
-      "total_records": 98086
+      "db_count": 6,
+      "total_records": 894398
     },
     {
       "id": "federal-govcon-deeptech",
@@ -8867,6 +8867,425 @@
       }
     },
     {
+      "slug": "b2b-cftc-enforcement-intel",
+      "title": "US CFTC Derivatives, Commodities & Crypto Enforcement Intelligence DB",
+      "short_title": "CFTC Derivatives & Crypto Enforcement",
+      "tagline": "Full-history CFTC enforcement docket across commodities, FX, swaps, and digital assets with linked legal filings, penalty extraction, and trading-ban flags.",
+      "vertical_id": "banking-private-capital-financial",
+      "vertical_name": "Banking, Private Capital & Financial Enforcement",
+      "vertical_short": "Banking & Capital",
+      "vertical_order": 1,
+      "source_agency": "U.S. Commodity Futures Trading Commission (CFTC)",
+      "source_url": "https://www.cftc.gov/LawRegulation/EnforcementActions/index.htm",
+      "duckdb_file": "cftc_enforcement_intel.duckdb",
+      "explorer_rel_path": "../b2b-cftc-enforcement-intel/explorer/index.html",
+      "buyer_personas": [
+        "Derivatives & Digital-Asset Compliance Teams",
+        "Financial Regulatory Defense Counsel",
+        "Institutional Crypto & Quant Funds",
+        "Bank & FCM Risk Officers"
+      ],
+      "pricing": {
+        "snapshot": "$990",
+        "annual": "$3,200/yr",
+        "enterprise": "$7,900/yr"
+      },
+      "key_insights": [
+        "Total Official CFTC Enforcement Actions: 2,608",
+        "Linked Official Legal Orders / Complaints: 3,221",
+        "Crypto / Digital Asset Actions: 108 (4.14% of all actions)",
+        "Actions Imposing Trading / Registration Bans: 53",
+        "Headline-Disclosed Monetary Penalties/Restitution: $72,033,883,415.30"
+      ],
+      "audit": {
+        "total_checks": 14,
+        "passed_checks": 14,
+        "failed_checks": 0,
+        "pass_rate_pct": 100.0,
+        "status": "PASS",
+        "source": "audit.json"
+      },
+      "sample": {
+        "sample_rows": 100,
+        "sample_columns": 16,
+        "column_names": [
+          "action_uid",
+          "press_release_id",
+          "action_date",
+          "action_timestamp_utc",
+          "action_year",
+          "title",
+          "press_release_url",
+          "source_page",
+          "doc_count",
+          "action_type",
+          "asset_class",
+          "violation_category",
+          "disclosed_penalty_usd",
+          "has_trading_ban",
+          "has_criminal_referral",
+          "is_crypto_related"
+        ],
+        "order_by": "disclosed_penalty_usd DESC NULLS LAST, action_uid ASC NULLS LAST"
+      },
+      "base_tables": [
+        {
+          "name": "annual_enforcement_trends",
+          "table_type": "BASE TABLE",
+          "row_count": 31,
+          "column_count": 8,
+          "columns": [
+            {
+              "name": "action_year",
+              "type": "INTEGER",
+              "nullable": true,
+              "non_null_count": 31,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "action_count",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 31,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "crypto_actions",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 31,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "manipulation_spoofing_actions",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 31,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "fraud_actions",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 31,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "whistleblower_awards",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 31,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "trading_ban_actions",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 31,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "headline_disclosed_usd",
+              "type": "DOUBLE",
+              "nullable": true,
+              "non_null_count": 31,
+              "completeness_pct": 100.0
+            }
+          ]
+        },
+        {
+          "name": "asset_class_summary",
+          "table_type": "BASE TABLE",
+          "row_count": 9,
+          "column_count": 7,
+          "columns": [
+            {
+              "name": "asset_class",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 9,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "action_count",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 9,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "share_pct",
+              "type": "DOUBLE",
+              "nullable": true,
+              "non_null_count": 9,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "headline_disclosed_usd",
+              "type": "DOUBLE",
+              "nullable": true,
+              "non_null_count": 9,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "trading_ban_count",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 9,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "first_action_date",
+              "type": "DATE",
+              "nullable": true,
+              "non_null_count": 9,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "latest_action_date",
+              "type": "DATE",
+              "nullable": true,
+              "non_null_count": 9,
+              "completeness_pct": 100.0
+            }
+          ]
+        },
+        {
+          "name": "enforcement_actions",
+          "table_type": "BASE TABLE",
+          "row_count": 2608,
+          "column_count": 16,
+          "columns": [
+            {
+              "name": "action_uid",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 2608,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "press_release_id",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 2608,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "action_date",
+              "type": "DATE",
+              "nullable": true,
+              "non_null_count": 2608,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "action_timestamp_utc",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 2608,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "action_year",
+              "type": "INTEGER",
+              "nullable": true,
+              "non_null_count": 2608,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "title",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 2608,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "press_release_url",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 2608,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "source_page",
+              "type": "INTEGER",
+              "nullable": false,
+              "non_null_count": 2608,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "doc_count",
+              "type": "INTEGER",
+              "nullable": false,
+              "non_null_count": 2608,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "action_type",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 2608,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "asset_class",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 2608,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "violation_category",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 2608,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "disclosed_penalty_usd",
+              "type": "DOUBLE",
+              "nullable": true,
+              "non_null_count": 1307,
+              "completeness_pct": 50.12
+            },
+            {
+              "name": "has_trading_ban",
+              "type": "BOOLEAN",
+              "nullable": false,
+              "non_null_count": 2608,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "has_criminal_referral",
+              "type": "BOOLEAN",
+              "nullable": false,
+              "non_null_count": 2608,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "is_crypto_related",
+              "type": "BOOLEAN",
+              "nullable": false,
+              "non_null_count": 2608,
+              "completeness_pct": 100.0
+            }
+          ]
+        },
+        {
+          "name": "enforcement_documents",
+          "table_type": "BASE TABLE",
+          "row_count": 3221,
+          "column_count": 5,
+          "columns": [
+            {
+              "name": "doc_uid",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 3221,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "action_uid",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 3221,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "doc_title",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 3221,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "doc_url",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 3221,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "doc_type",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 3221,
+              "completeness_pct": 100.0
+            }
+          ]
+        },
+        {
+          "name": "violation_summary",
+          "table_type": "BASE TABLE",
+          "row_count": 8,
+          "column_count": 5,
+          "columns": [
+            {
+              "name": "violation_category",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 8,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "action_count",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 8,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "share_pct",
+              "type": "DOUBLE",
+              "nullable": true,
+              "non_null_count": 8,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "headline_disclosed_usd",
+              "type": "DOUBLE",
+              "nullable": true,
+              "non_null_count": 8,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "trading_ban_count",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 8,
+              "completeness_pct": 100.0
+            }
+          ]
+        }
+      ],
+      "views": [],
+      "total_records": 5877,
+      "table_count": 5,
+      "view_count": 0,
+      "primary_table": "enforcement_actions",
+      "primary_table_rows": 2608,
+      "sort_col": "disclosed_penalty_usd",
+      "tie_col": "action_uid",
+      "date_coverage": "1995-07-27 to 2026-12-22",
+      "headline_metric": {
+        "label": "Disclosed CFTC Monetary Penalties & Restitution",
+        "value": 72033883415.3,
+        "display": "$72.03B"
+      },
+      "zip": {
+        "zip_path": "sample_zips/b2b-cftc-enforcement-intel_sample_pack.zip",
+        "zip_bytes": 26929,
+        "zip_sha256": "9d42908e55488395870eec00de82813f0aab774e4390abc41f917aa9f8e498c1",
+        "files": [
+          "README.md",
+          "PRICING_AND_LICENSE.md",
+          "DATA_DICTIONARY.md",
+          "SAMPLE_BUYER_REPORT.md",
+          "sample_100_rows.csv",
+          "sample_100_rows.parquet"
+        ]
+      }
+    },
+    {
       "slug": "b2b-sec-aaer-intel",
       "title": "US SEC Accounting & Auditing Enforcement Releases (AAER) Intelligence DB",
       "short_title": "SEC AAER Accounting Enforcement",
@@ -11149,6 +11568,1370 @@
         "zip_path": "sample_zips/b2b-ftc-intel_sample_pack.zip",
         "zip_bytes": 43348,
         "zip_sha256": "3439269a22e804a4a28781f1b3a8e920089a37502659e95bb8fdb58a037dd1fc",
+        "files": [
+          "README.md",
+          "PRICING_AND_LICENSE.md",
+          "DATA_DICTIONARY.md",
+          "SAMPLE_BUYER_REPORT.md",
+          "sample_100_rows.csv",
+          "sample_100_rows.parquet"
+        ]
+      }
+    },
+    {
+      "slug": "b2b-fda-food-recall-intel",
+      "title": "US FDA Food Safety & Enforcement Recall Intelligence DB (openFDA)",
+      "short_title": "FDA Food Safety Recalls",
+      "tagline": "Full openFDA food recall archive with normalized firm profiles, Class I/II/III severity, pathogen & allergen taxonomy, and 554K+ state-level exposure links.",
+      "vertical_id": "aviation-auto-consumer-workplace",
+      "vertical_name": "Aviation, Auto, Consumer & Workplace Safety",
+      "vertical_short": "Safety & Fleet Risk",
+      "vertical_order": 3,
+      "source_agency": "U.S. Food & Drug Administration (openFDA Food Enforcement Bulk Archive)",
+      "source_url": "https://open.fda.gov/apis/food/enforcement/",
+      "duckdb_file": "fda_food_recall_intel.duckdb",
+      "explorer_rel_path": "../b2b-fda-food-recall-intel/explorer/index.html",
+      "buyer_personas": [
+        "Food & CPG Supply-Chain Risk Teams",
+        "Product Contamination & Recall Insurers",
+        "Retailer QA & Vendor Compliance",
+        "Consumer Safety Law Firms"
+      ],
+      "pricing": {
+        "snapshot": "$1,090",
+        "annual": "$3,400/yr",
+        "enterprise": "$8,500/yr"
+      },
+      "key_insights": [
+        "Total Federal Food Recalls: 29,717",
+        "Distinct Enforcement Events: 8,014",
+        "Unique Normalized Recalling Firms: 5,205 (510 repeat offenders with >= 3 distinct events)",
+        "State-Level Exposure Links: 554,641 rows",
+        "FDA Classification Lag: Median 38.0 days (Mean 68.3 days)"
+      ],
+      "audit": {
+        "total_checks": 13,
+        "passed_checks": 13,
+        "failed_checks": 0,
+        "pass_rate_pct": 100.0,
+        "status": "PASS",
+        "source": "audit.json"
+      },
+      "sample": {
+        "sample_rows": 100,
+        "sample_columns": 29,
+        "column_names": [
+          "recall_uid",
+          "recall_number",
+          "event_id",
+          "status",
+          "classification",
+          "severity_rank",
+          "recalling_firm",
+          "firm_normalized",
+          "city",
+          "state",
+          "country",
+          "postal_code",
+          "voluntary_mandated",
+          "initial_firm_notification",
+          "recall_initiation_date",
+          "center_classification_date",
+          "report_date",
+          "termination_date",
+          "initiation_year",
+          "classification_lag_days",
+          "hazard_category",
+          "allergen_subtype",
+          "is_nationwide",
+          "state_count_mentioned",
+          "product_description",
+          "product_quantity",
+          "reason_for_recall",
+          "distribution_pattern",
+          "code_info"
+        ],
+        "order_by": "recall_initiation_date DESC NULLS LAST, recall_uid ASC NULLS LAST"
+      },
+      "base_tables": [
+        {
+          "name": "firm_risk_profiles",
+          "table_type": "BASE TABLE",
+          "row_count": 5205,
+          "column_count": 14,
+          "columns": [
+            {
+              "name": "firm_normalized",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 5205,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "sample_firm_name",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 5205,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "total_recalls",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 5205,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "unique_events",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 5205,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "class_i_recalls",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 5205,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "class_ii_recalls",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 5205,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "class_iii_recalls",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 5205,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "ongoing_recalls",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 5205,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "nationwide_recalls",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 5205,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "first_recall_date",
+              "type": "DATE",
+              "nullable": true,
+              "non_null_count": 5205,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "latest_recall_date",
+              "type": "DATE",
+              "nullable": true,
+              "non_null_count": 5205,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "class_i_pct",
+              "type": "DOUBLE",
+              "nullable": true,
+              "non_null_count": 5205,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "primary_hazard",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 5205,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "is_repeat_offender",
+              "type": "BOOLEAN",
+              "nullable": true,
+              "non_null_count": 5205,
+              "completeness_pct": 100.0
+            }
+          ]
+        },
+        {
+          "name": "hazard_annual_trends",
+          "table_type": "BASE TABLE",
+          "row_count": 422,
+          "column_count": 7,
+          "columns": [
+            {
+              "name": "initiation_year",
+              "type": "INTEGER",
+              "nullable": true,
+              "non_null_count": 422,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "hazard_category",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 422,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "classification",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 422,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "recall_count",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 422,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "unique_events",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 422,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "nationwide_count",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 422,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "median_classification_lag_days",
+              "type": "DOUBLE",
+              "nullable": true,
+              "non_null_count": 421,
+              "completeness_pct": 99.76
+            }
+          ]
+        },
+        {
+          "name": "recall_state_exposure",
+          "table_type": "BASE TABLE",
+          "row_count": 554641,
+          "column_count": 3,
+          "columns": [
+            {
+              "name": "recall_uid",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 554641,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "state_code",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 554641,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "via_nationwide",
+              "type": "BOOLEAN",
+              "nullable": false,
+              "non_null_count": 554641,
+              "completeness_pct": 100.0
+            }
+          ]
+        },
+        {
+          "name": "recalls",
+          "table_type": "BASE TABLE",
+          "row_count": 29717,
+          "column_count": 29,
+          "columns": [
+            {
+              "name": "recall_uid",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "recall_number",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 29716,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "event_id",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "status",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "classification",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "severity_rank",
+              "type": "INTEGER",
+              "nullable": false,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "recalling_firm",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "firm_normalized",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "city",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "state",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 29475,
+              "completeness_pct": 99.19
+            },
+            {
+              "name": "country",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "postal_code",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "voluntary_mandated",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 29716,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "initial_firm_notification",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 29714,
+              "completeness_pct": 99.99
+            },
+            {
+              "name": "recall_initiation_date",
+              "type": "DATE",
+              "nullable": true,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "center_classification_date",
+              "type": "DATE",
+              "nullable": true,
+              "non_null_count": 29716,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "report_date",
+              "type": "DATE",
+              "nullable": true,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "termination_date",
+              "type": "DATE",
+              "nullable": true,
+              "non_null_count": 28247,
+              "completeness_pct": 95.05
+            },
+            {
+              "name": "initiation_year",
+              "type": "INTEGER",
+              "nullable": true,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "classification_lag_days",
+              "type": "INTEGER",
+              "nullable": true,
+              "non_null_count": 29716,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "hazard_category",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "allergen_subtype",
+              "type": "VARCHAR",
+              "nullable": false,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "is_nationwide",
+              "type": "BOOLEAN",
+              "nullable": false,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "state_count_mentioned",
+              "type": "INTEGER",
+              "nullable": false,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "product_description",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "product_quantity",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 29280,
+              "completeness_pct": 98.53
+            },
+            {
+              "name": "reason_for_recall",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "distribution_pattern",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 29717,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "code_info",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 29688,
+              "completeness_pct": 99.9
+            }
+          ]
+        },
+        {
+          "name": "state_exposure_summary",
+          "table_type": "BASE TABLE",
+          "row_count": 52,
+          "column_count": 8,
+          "columns": [
+            {
+              "name": "state_code",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 52,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "total_recall_exposures",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 52,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "targeted_state_exposures",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 52,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "class_i_exposures",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 52,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "listeria_exposures",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 52,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "salmonella_exposures",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 52,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "allergen_exposures",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 52,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "unique_recalling_firms",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 52,
+              "completeness_pct": 100.0
+            }
+          ]
+        }
+      ],
+      "views": [],
+      "total_records": 590037,
+      "table_count": 5,
+      "view_count": 0,
+      "primary_table": "recalls",
+      "primary_table_rows": 29717,
+      "sort_col": "recall_initiation_date",
+      "tie_col": "recall_uid",
+      "date_coverage": "2008-02-22 to 2026-11-27",
+      "headline_metric": {
+        "label": "Federal Food Recall Actions (openFDA Full History)",
+        "value": 29717,
+        "display": "29,717"
+      },
+      "zip": {
+        "zip_path": "sample_zips/b2b-fda-food-recall-intel_sample_pack.zip",
+        "zip_bytes": 49103,
+        "zip_sha256": "15f381082bfb97fc0a27aa65c33c426ac67bedc336e089ef8b917d8844f41e85",
+        "files": [
+          "README.md",
+          "PRICING_AND_LICENSE.md",
+          "DATA_DICTIONARY.md",
+          "SAMPLE_BUYER_REPORT.md",
+          "sample_100_rows.csv",
+          "sample_100_rows.parquet"
+        ]
+      }
+    },
+    {
+      "slug": "b2b-ntsb-aviation-intel",
+      "title": "US NTSB Aviation Accidents, Incidents & OEM Safety Intelligence DB",
+      "short_title": "NTSB Aviation Accidents & OEM Safety",
+      "tagline": "Full NTSB aviation investigation corpus linking events, aircraft, engines, causal findings, narratives, and OEM safety profiles — directly complementary to FAA ADs.",
+      "vertical_id": "aviation-auto-consumer-workplace",
+      "vertical_name": "Aviation, Auto, Consumer & Workplace Safety",
+      "vertical_short": "Safety & Fleet Risk",
+      "vertical_order": 3,
+      "source_agency": "National Transportation Safety Board (NTSB Carol / avall.mdb)",
+      "source_url": "https://www.ntsb.gov/Pages/AviationQueryV2.aspx",
+      "duckdb_file": "ntsb_aviation_intel.duckdb",
+      "explorer_rel_path": "../b2b-ntsb-aviation-intel/explorer/index.html",
+      "buyer_personas": [
+        "Aviation & Aerospace Insurance Underwriters",
+        "Aircraft OEM & MRO Fleet Reliability Teams",
+        "Airline Safety & Operations Leaders",
+        "Aviation Litigation & Expert Witnesses"
+      ],
+      "pricing": {
+        "snapshot": "$1,290",
+        "annual": "$3,900/yr",
+        "enterprise": "$9,800/yr"
+      },
+      "key_insights": [
+        "Total NTSB Investigated Events: 31,551",
+        "Fatal Events: 6,444 (20.42% of events) | Total Fatalities: 16,917",
+        "Involved Aircraft Records: 32,111 across 4,052 normalized OEM makes",
+        "Structured NTSB Probable-Cause & Factor Findings: 73,631",
+        "Engine Powerplant Records: 28,910 | Official Investigation Narratives: 28,760"
+      ],
+      "audit": {
+        "total_checks": 16,
+        "passed_checks": 16,
+        "failed_checks": 0,
+        "pass_rate_pct": 100.0,
+        "status": "PASS",
+        "source": "audit.json"
+      },
+      "sample": {
+        "sample_rows": 100,
+        "sample_columns": 22,
+        "column_names": [
+          "ev_id",
+          "ntsb_no",
+          "ev_type",
+          "ev_date",
+          "ev_year",
+          "ev_month",
+          "ev_city",
+          "ev_state",
+          "ev_country",
+          "apt_name",
+          "dec_latitude",
+          "dec_longitude",
+          "wx_cond_basic",
+          "light_cond",
+          "ev_highest_injury",
+          "inj_tot_f",
+          "inj_tot_s",
+          "inj_tot_m",
+          "inj_tot_n",
+          "mid_air",
+          "on_ground_collision",
+          "invest_agy"
+        ],
+        "order_by": "inj_tot_f DESC NULLS LAST, ev_id ASC NULLS LAST"
+      },
+      "base_tables": [
+        {
+          "name": "aircraft",
+          "table_type": "BASE TABLE",
+          "row_count": 32111,
+          "column_count": 22,
+          "columns": [
+            {
+              "name": "ev_id",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 32111,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "aircraft_key",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 32111,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "ntsb_no",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 32111,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "regis_no",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 32067,
+              "completeness_pct": 99.86
+            },
+            {
+              "name": "acft_make",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 32069,
+              "completeness_pct": 99.87
+            },
+            {
+              "name": "make_normalized",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 32111,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "acft_model",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 32058,
+              "completeness_pct": 99.83
+            },
+            {
+              "name": "acft_series",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 11723,
+              "completeness_pct": 36.51
+            },
+            {
+              "name": "acft_year",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 17230,
+              "completeness_pct": 53.66
+            },
+            {
+              "name": "acft_category",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 31678,
+              "completeness_pct": 98.65
+            },
+            {
+              "name": "far_part",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 31389,
+              "completeness_pct": 97.75
+            },
+            {
+              "name": "damage",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 29872,
+              "completeness_pct": 93.03
+            },
+            {
+              "name": "homebuilt",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 32111,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "unmanned",
+              "type": "BOOLEAN",
+              "nullable": true,
+              "non_null_count": 32111,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "num_eng",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 27400,
+              "completeness_pct": 85.33
+            },
+            {
+              "name": "total_seats",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 25168,
+              "completeness_pct": 78.38
+            },
+            {
+              "name": "afm_hrs",
+              "type": "DOUBLE",
+              "nullable": true,
+              "non_null_count": 20614,
+              "completeness_pct": 64.2
+            },
+            {
+              "name": "oper_name",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 16168,
+              "completeness_pct": 50.35
+            },
+            {
+              "name": "type_fly",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 25597,
+              "completeness_pct": 79.71
+            },
+            {
+              "name": "acft_fire",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 31822,
+              "completeness_pct": 99.1
+            },
+            {
+              "name": "acft_expl",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 30997,
+              "completeness_pct": 96.53
+            },
+            {
+              "name": "air_medical",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 28116,
+              "completeness_pct": 87.56
+            }
+          ]
+        },
+        {
+          "name": "annual_aviation_trends",
+          "table_type": "BASE TABLE",
+          "row_count": 19,
+          "column_count": 7,
+          "columns": [
+            {
+              "name": "ev_year",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 19,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "total_events",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 19,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "accidents",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 19,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "incidents",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 19,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "fatal_events",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 19,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "total_fatalities",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 19,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "imc_weather_events",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 19,
+              "completeness_pct": 100.0
+            }
+          ]
+        },
+        {
+          "name": "engines",
+          "table_type": "BASE TABLE",
+          "row_count": 28910,
+          "column_count": 11,
+          "columns": [
+            {
+              "name": "ev_id",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 28910,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "aircraft_key",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 28910,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "eng_no",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 28910,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "eng_type",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 28647,
+              "completeness_pct": 99.09
+            },
+            {
+              "name": "eng_mfgr",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 28549,
+              "completeness_pct": 98.75
+            },
+            {
+              "name": "eng_model",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 28273,
+              "completeness_pct": 97.8
+            },
+            {
+              "name": "hp_or_lbs",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 25458,
+              "completeness_pct": 88.06
+            },
+            {
+              "name": "power_units",
+              "type": "DOUBLE",
+              "nullable": true,
+              "non_null_count": 25731,
+              "completeness_pct": 89.0
+            },
+            {
+              "name": "eng_time_total",
+              "type": "DOUBLE",
+              "nullable": true,
+              "non_null_count": 28910,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "eng_time_overhaul",
+              "type": "DOUBLE",
+              "nullable": true,
+              "non_null_count": 28910,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "carb_fuel_injection",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 21360,
+              "completeness_pct": 73.88
+            }
+          ]
+        },
+        {
+          "name": "events",
+          "table_type": "BASE TABLE",
+          "row_count": 31551,
+          "column_count": 22,
+          "columns": [
+            {
+              "name": "ev_id",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 31551,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "ntsb_no",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 31551,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "ev_type",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 31551,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "ev_date",
+              "type": "DATE",
+              "nullable": true,
+              "non_null_count": 31551,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "ev_year",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 31551,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "ev_month",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 31551,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "ev_city",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 31538,
+              "completeness_pct": 99.96
+            },
+            {
+              "name": "ev_state",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 26826,
+              "completeness_pct": 85.02
+            },
+            {
+              "name": "ev_country",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 31547,
+              "completeness_pct": 99.99
+            },
+            {
+              "name": "apt_name",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 19437,
+              "completeness_pct": 61.61
+            },
+            {
+              "name": "dec_latitude",
+              "type": "DOUBLE",
+              "nullable": true,
+              "non_null_count": 28095,
+              "completeness_pct": 89.05
+            },
+            {
+              "name": "dec_longitude",
+              "type": "DOUBLE",
+              "nullable": true,
+              "non_null_count": 28096,
+              "completeness_pct": 89.05
+            },
+            {
+              "name": "wx_cond_basic",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 26124,
+              "completeness_pct": 82.8
+            },
+            {
+              "name": "light_cond",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 25791,
+              "completeness_pct": 81.74
+            },
+            {
+              "name": "ev_highest_injury",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 31551,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "inj_tot_f",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 31551,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "inj_tot_s",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 31551,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "inj_tot_m",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 31551,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "inj_tot_n",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 31551,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "mid_air",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 487,
+              "completeness_pct": 1.54
+            },
+            {
+              "name": "on_ground_collision",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 487,
+              "completeness_pct": 1.54
+            },
+            {
+              "name": "invest_agy",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 31327,
+              "completeness_pct": 99.29
+            }
+          ]
+        },
+        {
+          "name": "findings",
+          "table_type": "BASE TABLE",
+          "row_count": 73631,
+          "column_count": 7,
+          "columns": [
+            {
+              "name": "ev_id",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 73631,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "aircraft_key",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 73631,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "finding_no",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 73631,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "finding_code",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 73631,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "finding_description",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 73629,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "cause_factor",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 43520,
+              "completeness_pct": 59.11
+            },
+            {
+              "name": "cm_in_pc",
+              "type": "\"NULL\"",
+              "nullable": true,
+              "non_null_count": 0,
+              "completeness_pct": 0.0
+            }
+          ]
+        },
+        {
+          "name": "narratives",
+          "table_type": "BASE TABLE",
+          "row_count": 28760,
+          "column_count": 5,
+          "columns": [
+            {
+              "name": "ev_id",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 28760,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "aircraft_key",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 28760,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "narr_cause",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 25209,
+              "completeness_pct": 87.65
+            },
+            {
+              "name": "narr_accp",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 24495,
+              "completeness_pct": 85.17
+            },
+            {
+              "name": "narr_accf",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 25226,
+              "completeness_pct": 87.71
+            }
+          ]
+        },
+        {
+          "name": "oem_safety_profiles",
+          "table_type": "BASE TABLE",
+          "row_count": 4052,
+          "column_count": 11,
+          "columns": [
+            {
+              "name": "make_normalized",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 4052,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "aircraft_events",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 4052,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "unique_events",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 4052,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "fatal_events",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 4052,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "total_fatalities",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 4052,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "destroyed_hulls",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 4052,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "substantial_damage",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 4052,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "fatal_rate_pct",
+              "type": "DOUBLE",
+              "nullable": true,
+              "non_null_count": 4052,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "median_airframe_hrs",
+              "type": "DOUBLE",
+              "nullable": true,
+              "non_null_count": 3073,
+              "completeness_pct": 75.84
+            },
+            {
+              "name": "first_event_date",
+              "type": "DATE",
+              "nullable": true,
+              "non_null_count": 4052,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "latest_event_date",
+              "type": "DATE",
+              "nullable": true,
+              "non_null_count": 4052,
+              "completeness_pct": 100.0
+            }
+          ]
+        },
+        {
+          "name": "probable_cause_summary",
+          "table_type": "BASE TABLE",
+          "row_count": 7241,
+          "column_count": 5,
+          "columns": [
+            {
+              "name": "finding_description",
+              "type": "VARCHAR",
+              "nullable": true,
+              "non_null_count": 7241,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "finding_count",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 7241,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "unique_events",
+              "type": "BIGINT",
+              "nullable": true,
+              "non_null_count": 7241,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "probable_cause_count",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 7241,
+              "completeness_pct": 100.0
+            },
+            {
+              "name": "fatal_finding_links",
+              "type": "HUGEINT",
+              "nullable": true,
+              "non_null_count": 7241,
+              "completeness_pct": 100.0
+            }
+          ]
+        }
+      ],
+      "views": [],
+      "total_records": 206275,
+      "table_count": 8,
+      "view_count": 0,
+      "primary_table": "events",
+      "primary_table_rows": 31551,
+      "sort_col": "inj_tot_f",
+      "tie_col": "ev_id",
+      "date_coverage": "2008-01-01 to 2026-11-30",
+      "headline_metric": {
+        "label": "NTSB Aviation Accidents & Incidents Investigated",
+        "value": 31551,
+        "display": "31,551"
+      },
+      "zip": {
+        "zip_path": "sample_zips/b2b-ntsb-aviation-intel_sample_pack.zip",
+        "zip_bytes": 18558,
+        "zip_sha256": "77c7d860959db4df0a2a80e4b63c5d6abd7fa70b573aafd25b74666b030a9b1f",
         "files": [
           "README.md",
           "PRICING_AND_LICENSE.md",
