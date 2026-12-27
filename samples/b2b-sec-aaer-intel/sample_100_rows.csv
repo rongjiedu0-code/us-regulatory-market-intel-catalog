@@ -1,0 +1,547 @@
+aaer_number,release_number,release_date,year,proceeding_type,respondents,respondent_category,primary_issuer_or_firm,accounting_violation_themes,disgorgement_usd,prejudgment_interest_usd,civil_penalty_usd,total_monetary_usd,has_rule_102e_suspension,has_officer_director_bar,has_cease_and_desist,statutory_citations,source_url,raw_file,raw_sha256,summary_verbatim_quote,summary_quote_char_offset
+AAER-4547,"33-11344, 34-101931",2024-12-16,2024,Administrative Proceeding,"[""Becton, Dickinson and Company""]",Public Issuer,"Becton, Dickinson and Company","[""expense_or_reserve_manipulation"", ""icfr_internal_controls""]",,,175000000.0,175000000.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 13a-15(a)"", ""Rule 12b-20"", ""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2024/33-11344.pdf,raw/files/AAER-4547.pdf,b25a17eb17403be3b7d4ae08cd77693aed5bd49fb337630e84954759fb5db3ef,"This matter involves Becton Dickinson’s repeated misrepresentations to investors
+regarding the risks it was taking in selling one of its most important products. From 2016 to early
+2020, BD understood its Alaris infusion pump, whose sales contributed about 10% of BD’s profits,
+required new regulatory clearance from the FDA to address historical changes to the device and to
+fix multiple software flaws that posed safety risks to patients. BD misrepresented t",1827
+AAER-4534,34-101353,2024-10-16,2024,Administrative Proceeding,"[""RTX Corporation""]",Public Issuer,RTX Corporation,"[""icfr_internal_controls"", ""books_and_records_fcpa""]",37400090.0,11786208.0,75000000.0,124186298.0,false,false,true,"[""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2024/34-101353.pdf,raw/files/AAER-4534.pdf,f99ff9599051c911f8ab65520af2e7563718262d8ae6737aa1517fbd8a3470cf,"This matter concerns violations of the anti-bribery, books and records, and internal accounting
+controls provisions of the Foreign Corrupt Practices Act of 1977 (the “FCPA”) by RTX
+Corporation, formed after a merger and name change involving Raytheon Company and
+Raytheon Technologies Corp. (collectively “Raytheon”). Raytheon Company was a
+Massachusetts-headquartered company that provided aerospace and defense systems for
+military, and government customers",1502
+AAER-4468,34-98622,2023-09-29,2023,Administrative Proceeding,"[""Albemarle Corporation""]",Public Issuer,Albemarle Corporation,"[""icfr_internal_controls"", ""books_and_records_fcpa""]",81856863.0,21761447.0,,103618310.0,false,false,true,"[""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2023/34-98622.pdf,raw/files/AAER-4468.pdf,38d8d004b5d62042f0422af437aa569e5613a199927576db4d54f39ec029ac6a,"This matter concerns violations of the anti-bribery, books and records, and internal
+accounting controls provisions of the Foreign Corrupt Practices Act of 1977 (the “FCPA”) by
+Albemarle, a global specialty chemicals company that develops and sells catalysts used in the
+operation of oil refineries. From at least 2009 through 2017, Albemarle’s agents paid bribes to obtain
+sales of catalysts to public-sector oil refineries in Vietnam, India, and Indonesia an",1510
+AAER-4519,"33-11302, 34-101014",2024-09-12,2024,Administrative Proceeding,"[""FirstEnergy Corp.""]",Public Issuer,FirstEnergy Corp.,"[""icfr_internal_controls"", ""related_party_disclosure"", ""books_and_records_fcpa""]",,,100000000.0,100000000.0,false,false,true,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-15(a)"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2024/33-11302.pdf,raw/files/AAER-4519.pdf,045bed1587d8bb39caaaa5a261f04d5a711449214589d534c361e6de0742fed4,"These proceedings arise out of FirstEnergy’s participation in a multi-year political
+corruption scheme. Between 2017 and 2020, FirstEnergy and FirstEnergy Solutions (“FES”),
+through FirstEnergy Service Company, made payments totaling approximately $60 million to
+Generation Now (“GenNow”) in exchange for specific official action for the benefit of
+FirstEnergy and FES. GenNow, an Internal Revenue Code Section 501(c)(4) entity, was
+controlled by Larry Househo",1724
+AAER-4481,34-99308,2024-01-10,2024,Administrative Proceeding,"[""SAP SE""]",Public Issuer,SAP SE,"[""icfr_internal_controls"", ""books_and_records_fcpa""]",85046035.0,13405149.0,,98451184.0,false,false,true,"[""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2024/34-99308.pdf,raw/files/AAER-4481.pdf,0cf658c2c437d0a78372dfc261218f840cc00baf16bbcdc0f22f8ea52df44102,"This matter concerns SAP’s violations of the anti-bribery, books and records, and
+internal accounting controls provisions of the Foreign Corrupt Practices Act (the “FCPA”). SAP is
+a global software company headquartered in Walldorf, Germany. From at least December 2014
+through December 2018, SAP employed third-party intermediaries and consultants in various
+schemes to make improper payments to government officials in order to obtain and retain business
+in",1499
+AAER-4368,34-96529,2022-12-19,2022,Administrative Proceeding,"[""Honeywell International Inc.""]",Public Issuer,Honeywell International Inc.,"[""icfr_internal_controls"", ""books_and_records_fcpa""]",64672563.0,16485630.0,,81158193.0,false,false,true,"[""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2022/34-96529.pdf,raw/files/AAER-4368.pdf,b1348470c24b926e0b77ff41e4e25692d546910974214b4d468ee55d9fedffcb,"This matter concerns violations of the anti-bribery, books and records, and
+internal accounting controls provisions of the Foreign Corrupt Practices Act (“FCPA”) by
+Honeywell International Inc. (“Honeywell”), in connection with bribery schemes in Brazil
+and Algeria. In Brazil, Honeywell’s U.S. wholly-owned subsidiary, Honeywell UOP
+(“UOP”), which, with the assistance of an intermediary, offered as much as $4 million to a
+Brazilian official to win a contrac",1537
+AAER-4406,34-97479,2023-05-11,2023,Administrative Proceeding,"[""Koninklijke Philips N.V.""]",Corporate Executive,Koninklijke Philips N.V.,"[""icfr_internal_controls"", ""books_and_records_fcpa""]",41126170.0,6047633.0,15000000.0,62173803.0,false,false,true,"[""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2023/34-97479.pdf,raw/files/AAER-4406.pdf,c2f956b645badbb2693f89f582755ee4e1319bcd88e345f3bee61318b28228b8,"These proceedings arise from violations of the books and records and internal
+accounting controls provisions of the Foreign Corrupt Practices Act of 1977 (the “FCPA”). [15
+U.S.C. § 78dd]. Philips, headquartered in the Netherlands, is a global manufacturer of health
+technology products, including diagnostic imaging equipment and patient monitoring systems.
+Between 2014 and 2019, Philips China employees, distributors, or sub-dealers engaged in
+improper condu",1577
+AAER-4467,"33-11248, 34-98616",2023-09-28,2023,Administrative Proceeding,"[""Exelon Corporation"", ""Commonwealth Edison Company""]",Public Issuer,Exelon Corporation,"[""icfr_internal_controls""]",,,46200000.0,46200000.0,false,false,true,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 17(a)"", ""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2023/33-11248.pdf,raw/files/AAER-4467.pdf,fa20b342b8b37e11a0b3ac337640a29c7d017bf28cd2fe9aaa40ad1b05073103,"These proceedings arise out of violations of the antifraud, books and records, and internal
+accounting control provisions of the Securities Act and the Exchange Act by Respondents as a
+result of a multi-year scheme by ComEd to corruptly influence and reward Michael Madigan
+(“Madigan”), the then-Speaker of the Illinois House of Representatives, for his assistance with
+respect to legislation affecting ComEd’s business. The scheme occurred from around 2011
+th",1823
+AAER-4542,"33-11328, 34-101702",2024-11-22,2024,Administrative Proceeding,"[""United Parcel Service, Inc.""]",Public Issuer,"United Parcel Service, Inc.","[""icfr_internal_controls"", ""valuation_impairment""]",,,45000000.0,45000000.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 13a-15(a)"", ""Rule 12b-20"", ""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2024/33-11328.pdf,raw/files/AAER-4542.pdf,4f58080bf91bfd6877fe6af190d14d811c3ef00e766120919a1d76db8346470d,"This matter concerns UPS’s failures to adhere to the basic accounting principle that
+the “fair value” of an asset is the price that would be received to sell that asset in an orderly
+transaction between market participants. These failures resulted in material misrepresentations to
+investors regarding its earnings and other reported items and activities.",1806
+AAER-4582,"33-11403, 34-104697",2026-01-27,2026,Administrative Proceeding,"[""Archer-Daniels-Midland Company"", ""Vince Macciocchi"", ""Ray Young""]",Mixed,Archer-Daniels-Midland Company,"[""icfr_internal_controls""]",780000.0,199953.0,40200000.0,41179953.0,false,true,true,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20"", ""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2026/33-11403.pdf,raw/files/AAER-4582.pdf,7efce42975211da7fd02cb031b065e554e0cba33b70f56fd543882d2025dc95c,"This matter concerns accounting and disclosure fraud at Archer-Daniels-Midland
+Company that materially inflated the performance of a key business segment, “Nutrition,” which the
+company touted to investors as an important driver of the company’s overall growth.
+2.
+Vikram Luthar, former CFO of Nutrition and subsequently ADM, along with Vince
+Macciocchi, Nutrition’s former President, led a series of transactions that inflated Nutrition’s
+operating profit at",1940
+AAER-4437,34-98103,2023-08-10,2023,Administrative Proceeding,"[""Grupo Aval Acciones y Valores S.A."", ""Corporación Financiera Colombiana S.A.""]",Corporate Executive,Grupo Aval Acciones y Valores S.A.,"[""icfr_internal_controls"", ""books_and_records_fcpa""]",32139731.0,8129558.0,,40269289.0,false,false,true,"[""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2023/34-98103.pdf,raw/files/AAER-4437.pdf,52d1df80deac1688f614f0d59053ca7593f6f398e121669a8601cddfc8dd1089,"These proceedings arise out of Corficolombiana’s involvement, through its former
+president as described below, in a bribery scheme related to the largest highway construction
+project in the history of Colombia, known as Ruta del Sol II (“RDS 2”), and specifically the
+construction of a road extension to the RDS 2 (the “Ocaña-Gamarra Extension”). The bribe
+scheme took place against a backdrop of a failure to maintain sufficient internal accounting
+controls a",1652
+AAER-4550,34-101987,2024-12-19,2024,Administrative Proceeding,"[""AAR CORP.""]",Public Issuer,AAR CORP.,"[""icfr_internal_controls"", ""books_and_records_fcpa""]",23451100.0,5785524.0,,29236624.0,false,false,true,"[""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2024/34-101987.pdf,raw/files/AAER-4550.pdf,0916d601109815b1d7fa1a7a4b275b7d38548c9e22df0c508e339408f6f2171f,"This matter concerns violations of the anti-bribery, books and records, and internal
+accounting controls provisions of the Foreign Corrupt Practices Act of 1977 (the “FCPA”) by AAR,
+a provider of aviation products and services, arising from two separate bribery schemes. One
+scheme was in connection with the sale of two Airbus A330 aircraft to Nepal Airlines Corporation
+(“Nepal Airlines”), a government-owned airline, and the second was in connection with th",1493
+AAER-4466,34-98615,2023-09-28,2023,Administrative Proceeding,"[""Clear Channel Outdoor Holdings, Inc.""]",Public Issuer,"Clear Channel Outdoor Holdings, Inc.","[""icfr_internal_controls"", ""related_party_disclosure"", ""books_and_records_fcpa""]",16355567.0,3760920.0,6000000.0,26116487.0,false,false,true,"[""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2023/34-98615.pdf,raw/files/AAER-4466.pdf,e51a1c03770fe81381c2b2537ea424b8abeb74c02015c05707e39f6755d8781f,"This matter concerns violations of the anti-bribery, recordkeeping, and internal
+accounting controls provisions of the Foreign Corrupt Practices Act of 1977 (“FCPA”) by Clear
+Channel Outdoor Holdings, Inc. (“CCOH”), a Texas-headquartered company in the out-of-home
+advertising industry, in connection with the actions of its agent, CCOH’s former indirect, majorityowned Chinese subsidiary, Clear Media Limited (“Clear Media”). From at least 2012 through
+2017,",1616
+AAER-4490,"33-11274, 34-99637",2024-02-29,2024,Administrative Proceeding,"[""Lordstown Motors Corp.""]",Public Issuer,Lordstown Motors Corp.,"[""pcaob_audit_failure"", ""auditor_independence""]",25500000.0,,,25500000.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 12b-20"", ""Rule 2-01 (Reg S-X)"", ""PCAOB Auditing Standards""]",https://www.sec.gov/files/litigation/admin/2024/33-11274.pdf,raw/files/AAER-4490.pdf,a8bbd14217aed1faa8aff4eebd94c2b102d91e4427bd9c2ab7fb9e80072ff057,"These proceedings arise from misrepresentations by Lordstown and its former Chairman
+and CEO, Steve Burns, about the company’s plans to develop the first full-size electric pickup
+truck called the Endurance during and after the process of taking the company public.
+Lordstown, founded by Burns in 2019, became publicly traded in October 2020 through a merger
+with a special purpose acquisition company (“SPAC”) called DiamondPeak Holdings
+Corporation (“Diamond",1808
+AAER-4558,"33-11356, 34-102226",2025-01-17,2025,Administrative Proceeding,"[""American Electric Power Company, Inc.""]",Public Issuer,"American Electric Power Company, Inc.","[""icfr_internal_controls"", ""related_party_disclosure"", ""books_and_records_fcpa""]",,,19000000.0,19000000.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2025/33-11356.pdf,raw/files/AAER-4558.pdf,a55feb1f3354d0fe08be227f5b1eb20f453743dac8e9b53a4e0bc2409c8dde31,"These proceedings arise out of American Electric Power’s violations of the federal
+securities laws in connection with its relationship with, and statements made about, Empowering
+Ohio’s Economy, Inc. (“Empowering Ohio”), an Internal Revenue Code Section 501(c)(4) entity
+that American Electric Power formed, fully funded, and controlled.
+In July 2020, former Speaker of the Ohio House of Representatives Larry Householder
+(“Householder”) and Generation Now, In",1843
+AAER-4608,34-107057,2026-12-03,2026,Administrative Proceeding,"[""R.R. Donnelley & Sons Company""]",Public Issuer,R.R. Donnelley & Sons Company,"[""icfr_internal_controls"", ""books_and_records_fcpa""]",13036317.0,1561279.0,3000000.0,17597596.0,false,false,true,"[""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2026/34-107057.pdf,raw/files/AAER-4608.pdf,c582e240c9f8f31eb9ff376f8ebf1db6c965813ab75414125051b73f3c5ddfb0,"This matter concerns violations of the anti-bribery, books and records, and internal
+accounting controls provisions of the Foreign Corrupt Practices Act of 1977 (the “FCPA”) by RR
+Donnelley, a global commercial communications company. RR Donnelley acted through agents,
+including its former Brazilian subsidiary, R.R. Donnelley Editora e Gráfica Ltda. (“RRD-Brazil”),
+and a purported third-party sales agent (“Intermediary Entity”), in connection with a scheme",1612
+AAER-4386,34-97049,2023-03-06,2023,Administrative Proceeding,"[""Rio Tinto plc""]",Public Issuer,Rio Tinto plc,"[""icfr_internal_controls"", ""books_and_records_fcpa""]",,,15000000.0,15000000.0,false,false,true,"[""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2023/34-97049.pdf,raw/files/AAER-4386.pdf,7c10fe8308cd4035a09494359b1f3dd478b972bc1c0aa36c43d5e6bddfa8c082,"This matter concerns Rio Tinto’s violations of the books and records and internal
+accounting controls provisions of the Foreign Corrupt Practices Act (the “FCPA”) in connection
+with a bribery scheme involving a consultant to retain Rio Tinto’s existing mining rights in Guinea.
+Rio Tinto is a dual-listed metal and mining company with headquarters in Australia and the United
+Kingdom. On July 7, 2011, Rio Tinto hired a French investment banker and close frien",1596
+AAER-4537,"33-11326, 34-101574",2024-11-12,2024,Administrative Proceeding,"[""Elanco Animal Health Inc.""]",Public Issuer,Elanco Animal Health Inc.,"[""revenue_recognition"", ""icfr_internal_controls""]",,,15000000.0,15000000.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 13a-15(a)"", ""Rule 12b-20""]",https://www.sec.gov/files/litigation/admin/2024/33-11326.pdf,raw/files/AAER-4537.pdf,3f2f754a668b395db4e688f4adde81118e40aa715df876fecb48872fea0383e8,"This matter concerns Elanco’s failure to disclose material information concerning its
+sales practices that rendered statements it made about its revenue growth misleading. Following a
+spin-off from Eli Lilly and Company (“Lilly”) in September 2018, Elanco emphasized internally
+the importance of meeting guidance on its revenue, core revenue growth, and earnings-per-share
+(“EPS”) provided to investors and analysts, to prove that Elanco could succeed as a sta",1802
+AAER-4500,"33-11283, 34-100053",2024-05-03,2024,Administrative Proceeding,"[""BF Borgers CPA PC"", ""Benjamin F. Borgers, CPA""]",Audit Firm or CPA,BF Borgers CPA PC,"[""pcaob_audit_failure""]",,,14000000.0,14000000.0,true,false,true,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-13"", ""Section 15(d)"", ""Rule 102(e)"", ""Section 4C"", ""Rule 2-02(b) (Reg S-X)"", ""Rule 2-06 (Reg S-X)"", ""PCAOB Auditing Standards""]",https://www.sec.gov/files/litigation/admin/2024/33-11283.pdf,raw/files/AAER-4500.pdf,9e365abe569c14ecdf19642f289cb964725c778798be76060eea006e638a39f8,"This matter involves the deliberate and systematic failure to audit and review public
+company and SEC-registered broker-dealer clients’ financial statements in accordance with Public
+Company Accounting Oversight Board (“PCAOB”) standards by PCAOB-registered auditing firm
+BF Borgers, and its owner and managing member, certified public accountant Borgers, and their
+fraudulent issuance of audit reports falsely representing that they had done so from at least",2696
+AAER-4469,"33-11251, 34-98629",2023-09-29,2023,Administrative Proceeding,"[""Newell Brands Inc."", ""Michael B. Polk""]",Mixed,Newell Brands Inc.,"[""revenue_recognition"", ""icfr_internal_controls"", ""non_gaap_metrics""]",,,12610000.0,12610000.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 13a-15(a)"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 13(b)(5)"", ""Rule 13b2-1"", ""Rule 13b2-2"", ""Regulation G""]",https://www.sec.gov/files/litigation/admin/2023/33-11251.pdf,raw/files/AAER-4469.pdf,689f113182b9f54daa09ce0878f9e43b29104c82743a01732f0ae0cf6d27af99,"This matter involves Newell’s misleading statements regarding non-GAAP
+financial measures that it called “core sales growth” and “core sales,” which Newell described in
+its earnings releases as giving investors “a more complete understanding of underlying sales
+trends.” Newell explained that the core sales measure would allow investors to understand “sales
+on a consistent basis” by removing from its “net sales” measure the effects of acquisitions,
+divestit",1929
+AAER-4423,34-97773,2023-06-21,2023,Administrative Proceeding,"[""Marcum LLP""]",Audit Firm or CPA,Marcum LLP,"[""icfr_internal_controls"", ""pcaob_audit_failure"", ""auditor_independence"", ""related_party_disclosure""]",,,10000000.0,10000000.0,false,false,true,"[""Rule 102(e)"", ""Section 4C"", ""Rule 2-02(b) (Reg S-X)"", ""PCAOB Auditing Standards""]",https://www.sec.gov/files/litigation/admin/2023/34-97773.pdf,raw/files/AAER-4423.pdf,289307d68c111031a37746b94948b165c65f533bcce670a770734c707f86c857,"This matter involves systemic quality control failures and violations of audit
+standards by Marcum from at least 2020. The violations of Public Company Accounting Oversight
+Board (“PCAOB”) professional standards identified in this Order were primarily in connection with
+audit work for special purpose acquisition companies (“SPACs”). However, the nature of these
+professional standard violations—including their volume and range—reflects deficiencies relevant",2770
+AAER-4518,34-100984,2024-09-10,2024,Administrative Proceeding,"[""Deere & Company""]",Public Issuer,Deere & Company,"[""icfr_internal_controls"", ""books_and_records_fcpa""]",4343401.0,1086954.0,4500000.0,9930355.0,false,false,true,"[""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2024/34-100984.pdf,raw/files/AAER-4518.pdf,05bc1efe9dc229a827e239b17a2cc8c0ba6691db371d61fc5669bb16e3eaf1b7,"This matter concerns violations of the books and records and internal accounting
+controls provisions of the Foreign Corrupt Practices Act of 1977 (the “FCPA”) by Deere, a global
+agricultural machinery manufacturer, through its wholly owned subsidiary, Wirtgen Thailand.
+From at least late 2017 through 2020, Wirtgen Thailand made improper payments to foreign
+officials at multiple government entities, including the Royal Thai Air Force and the Department of
+H",1582
+AAER-4375,"33-11156, 34-96909",2023-02-14,2023,Administrative Proceeding,"[""Roadrunner Transportation Systems, Inc.""]",Public Issuer,"Roadrunner Transportation Systems, Inc.","[""expense_or_reserve_manipulation"", ""icfr_internal_controls"", ""valuation_impairment""]",7096092.0,2539819.71,,9635911.71,false,false,true,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2023/33-11156.pdf,raw/files/AAER-4375.pdf,59cbe77039febf58f143eece5021d21da42d5ec0da9dcef7cc6a76df5dda1d57,"ORDER INSTITUTING CEASE-ANDDESIST PROCEEDINGS PURSUANT TO
+SECTION 8A OF THE SECURITIES ACT
+OF 1933 AND SECTION 21C OF THE
+SECURITIES EXCHANGE ACT OF 1934,
+MAKING FINDINGS, AND IMPOSING
+REMEDIAL SANCTIONS AND A
+CEASE-AND-DESIST ORDER",319
+AAER-4390,LR-25662,2023-03-13,2023,Litigation Release,"[""Evoqua Water Technologies Corp."", ""Imran Parekh""]",Mixed,Evoqua Water Technologies Corp.,"[""revenue_recognition"", ""icfr_internal_controls""]",,,8500000.0,8500000.0,false,true,false,"[""Section 10(b)"", ""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(5)""]",https://www.sec.gov/enforcement-litigation/litigation-releases/lr-25662,raw/files/AAER-4390.html,bf7f3c77567d8ee6e8e65f6a128410c22550aa4c81e872a2188b31cf8bd00b1f,"The Securities and Exchange Commission charged Pittsburgh, Pennsylvania-based Evoqua Water Technologies Corp. and its former division-level finance director Imran Parekh for improper accounting practices that materially misstated Evoqua's revenue reported in the company's SEC filings during 2017 and 2018. Evoqua and Parekh have agreed to settle the charges by, among other things, agreeing to injunctions against future violations of the securities laws and",404
+AAER-4513,LR-26078,2024-08-15,2024,Litigation Release,"[""SAExploration Holdings, Inc., et al.""]",Public Issuer,"SAExploration Holdings, Inc., et al.","[""icfr_internal_controls""]",7274161.0,1081145.0,,8355306.0,false,true,false,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 13(b)(5)"", ""Rule 13b2-1"", ""Rule 13b2-2""]",https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26078,raw/files/AAER-4513.html,62096dea264dec0ffeb75ac476be7433829dd191c85466c67d3db297bd1e25f9,"U.S. SECURITIES AND EXCHANGE COMMISSION LITIGATION RELEASE NO. 26078 / August 15, 2024 ACCOUNTING AND AUDITING ENFORCEMENT NO. 4513 / August 15, 2024",60
+AAER-4391,"33-11166, 34-97140",2023-03-14,2023,Administrative Proceeding,"[""DXC Technology Company""]",Public Issuer,DXC Technology Company,"[""icfr_internal_controls"", ""non_gaap_metrics""]",,,8000000.0,8000000.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 13a-15(a)"", ""Rule 12b-20"", ""Regulation G""]",https://www.sec.gov/files/litigation/admin/2023/33-11166.pdf,raw/files/AAER-4391.pdf,4df1250ff775ec4a36fdcfd156386a2a10855ce632c5fa1b50c6d37a02f9df81,"This matter concerns material misstatements made by DXC in its reporting and
+disclosures of non-GAAP financial performance measures, including non-GAAP net income and
+non-GAAP diluted earnings per share (“EPS”), in multiple quarterly and annual Exchange Act
+reports and earnings releases. From the end of the company’s fiscal year 2018 through the third
+quarter of its fiscal year 2020 (“relevant period”),2 DXC disclosed that it excluded transaction,
+separati",1789
+AAER-4556,33-11354,2025-01-17,2025,Administrative Proceeding,"[""GrubMarket, Inc.""]",Public Issuer,"GrubMarket, Inc.","[""revenue_recognition"", ""auditor_independence"", ""non_gaap_metrics""]",,,8000000.0,8000000.0,false,false,true,"[""Section 17(a)""]",https://www.sec.gov/files/litigation/admin/2025/33-11354.pdf,raw/files/AAER-4556.pdf,2177139134d6712fce484c82e67b7e19afe84dc376ee89baf61f49e1942c19ac,"ORDER INSTITUTING CEASE-ANDDESIST PROCEEDINGS PURSUANT TO
+SECTION 8A OF THE SECURITIES ACT
+OF 1933, MAKING FINDINGS, AND
+IMPOSING A CEASE-AND-DESIST
+ORDER",265
+AAER-4403,34-97381,2023-04-26,2023,Administrative Proceeding,"[""Frank's International N.V.""]",Corporate Executive,Frank's International N.V.,"[""icfr_internal_controls"", ""books_and_records_fcpa""]",4176858.0,821863.0,3000000.0,7998721.0,false,false,true,"[""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2023/34-97381.pdf,raw/files/AAER-4403.pdf,09a5c205bde42434941e3da66aaed4d47a651dee13c8e61d660d85ce45a310f4,"This matter concerns violations of the anti-bribery, books and records, and internal
+accounting controls provisions of the Foreign Corrupt Practices Act (“FCPA”) by Frank’s. From
+approximately January 2008 through October 2014, Frank’s paid commissions to a sales agent in
+Angola when Frank’s subsidiary employees based in the region knew that there was a high
+probability that the agent would use the commissions to bribe Angolan government officials on
+behal",1931
+AAER-4450,34-98222,2023-08-25,2023,Administrative Proceeding,"[""3M Company""]",Public Issuer,3M Company,"[""icfr_internal_controls"", ""books_and_records_fcpa""]",3538897.0,1042721.0,2000000.0,6581618.0,false,false,true,"[""Section 13(a)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2023/34-98222.pdf,raw/files/AAER-4450.pdf,e5ab4823ce2dd7bbcc931261b9ed44cc0061e2fb7ae42f39aeed50d7c5ec24ca,"This matter concerns violations of the books and records and internal accounting
+control provisions of the Foreign Corrupt Practices Act (“FCPA”) by 3M resulting from conduct
+by one of its China-based subsidiaries, 3M-China Ltd. (“3M-China”) from at least 2014 to 2018
+(the “Relevant Period”). During that time, employees of 3M-China arranged for Chinese health
+care officials (“Chinese Government Officials” or “Officials”) employed by its state-owned entity",1552
+AAER-4473,34-98849,2023-11-02,2023,Administrative Proceeding,"[""Royal Bank of Canada""]",Corporate Executive,Royal Bank of Canada,"[""icfr_internal_controls""]",,,6000000.0,6000000.0,false,false,true,"[""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2023/34-98849.pdf,raw/files/AAER-4473.pdf,0c8efa3bb89d55f3cbd668aec6a5bd25b2770420be109333ec5a86ba6a990a69,"This matter concerns internal accounting control deficiencies relating to accounting
+for internally developed software (“IDS”) costs by Respondent Royal Bank of Canada. From 2008
+through 2020, Respondent experienced a growth in IDS spending to support the growth of the
+organization. However, development of its control environment did not keep pace and internal
+accounting control deficiencies affected Respondent’s cost capitalization accounting for IDS
+proj",1583
+AAER-4480,"33-11260, 34-99228",2023-12-22,2023,Administrative Proceeding,"[""Brooge Energy Limited"", ""Nicolaas Lammert Paardenkooper"", ""Lina Saheb""]",Mixed,Brooge Energy Limited,"[""revenue_recognition"", ""icfr_internal_controls"", ""related_party_disclosure""]",,,5200000.0,5200000.0,false,true,true,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 12b-20"", ""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 13(b)(5)"", ""Rule 13b2-1"", ""Rule 13b2-2""]",https://www.sec.gov/files/litigation/admin/2023/33-11260.pdf,raw/files/AAER-4480.pdf,e8ccc62ebc410a71f995ef40a01283b8fd88fcbbcf752a64ab479994b99762a0,"These proceedings arise out of an accounting and offering fraud by Brooge, which
+is a publicly-traded company that owns and operates an oil storage facility in Fujairah, United
+Arab Emirates (“UAE”).
+2.
+Brooge went public through a special purpose acquisition company (“SPAC”)
+transaction in December 2019. Before and after going public between thirty (30) and eighty (80)
+percent of Brooge’s revenues were unsupported and materially misstated from 2018 throug",2006
+AAER-4373,34-96819,2023-02-07,2023,Administrative Proceeding,"[""Gentex Corporation"", ""Kevin C. Nash""]",Mixed,Gentex Corporation,"[""expense_or_reserve_manipulation"", ""icfr_internal_controls""]",,,4075000.0,4075000.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 13a-15(a)"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 13(b)(5)"", ""Rule 13b2-1""]",https://www.sec.gov/files/litigation/admin/2023/34-96819.pdf,raw/files/AAER-4373.pdf,e877bc15b12ed57b20e561b51847bf487198735a145b4deb69ce4c377b32d54b,"This matter involves deficiencies in Gentex’s accounting for its executive and
+employee bonus compensation programs from the third quarter of 2015 through the second quarter
+of 2018 (the “Relevant Period”). These deficiencies were caused by an ineffective system of
+internal accounting controls, which made it possible for the company’s then-Chief Accounting
+Officer, Nash, and others in the accounting group, to make certain adjustments to the bonus
+compensat",1682
+AAER-4384,34-97044,2023-03-06,2023,Administrative Proceeding,"[""Flutter Entertainment and plc as successor-in-interest to The Stars Group, Inc.""]",Public Issuer,"Flutter Entertainment and plc as successor-in-interest to The Stars Group, Inc.","[""icfr_internal_controls"", ""books_and_records_fcpa""]",,,4000000.0,4000000.0,false,false,true,"[""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2023/34-97044.pdf,raw/files/AAER-4384.pdf,3eae9624802f514838f35148e8c13a07c1055932bf04aa3fb0be5eeb7b2bbe5c,"This matter concerns violations of the books and records and internal accounting
+controls provisions of the Foreign Corrupt Practices Act of 1977 (“FCPA”) by the Company.
+Between May 26, 2015 and May 15, 2020 while the Company’s shares were registered with the
+Commission (the “Relevant Period”), the Company paid approximately $8.9 million to consultants
+in Russia in support of the Company’s operations and its efforts to have poker legalized in that
+country",1743
+AAER-4541,34-101649,2024-11-18,2024,Administrative Proceeding,"[""BIT Mining Ltd.""]",Public Issuer,BIT Mining Ltd.,"[""icfr_internal_controls"", ""books_and_records_fcpa""]",,,4000000.0,4000000.0,false,false,true,"[""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2024/34-101649.pdf,raw/files/AAER-4541.pdf,023a3154eb6a3a6ef62cbdef2115d5389cf652d49a3ce59636c7898927189225,"This matter arises from violations of the anti-bribery, books and records, and
+internal accounting controls provisions of the Foreign Corrupt Practices Act (“FCPA”) by
+500.com, which at the time of the misconduct was an online sports lottery service provider
+headquartered in Shenzhen, China. From 2017 to 2019, Respondent engaged in a widespread
+bribery scheme to influence numerous foreign government officials, including members of Japan’s
+parliament, in it",1708
+AAER-4506,"33-11289, 34-100288",2024-06-06,2024,Administrative Proceeding,"[""HF Foods Group Inc.""]",Public Issuer,HF Foods Group Inc.,"[""icfr_internal_controls"", ""related_party_disclosure""]",,,3900000.0,3900000.0,false,false,true,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 13a-15(a)"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2024/33-11289.pdf,raw/files/AAER-4506.pdf,b504e5af4683da6cc687686b0ab0792164af6b070ca39787267fedd14835596b,"ORDER INSTITUTING CEASE-AND-DESIST
+PROCEEDINGS PURSUANT TO SECTION 8A
+OF THE SECURITIES ACT OF 1933 AND
+SECTION 21C OF THE SECURITIES
+EXCHANGE ACT OF 1934, MAKING
+FINDINGS, AND IMPOSING A CEASE-ANDDESIST ORDER
+I.",356
+AAER-4346,34-95948,2022-09-30,2022,Administrative Proceeding,"[""RSM US LLP""]",Audit Firm or CPA,RSM US LLP,"[""revenue_recognition"", ""icfr_internal_controls"", ""pcaob_audit_failure""]",,,3750000.0,3750000.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-1"", ""Rule 102(e)"", ""Section 4C"", ""Rule 2-02(b) (Reg S-X)"", ""PCAOB Auditing Standards""]",https://www.sec.gov/files/litigation/admin/2022/34-95948.pdf,raw/files/AAER-4346.pdf,c2224e90a4b2520c5e6e372ff45631d243f8603e0e15bb3e98188dcc7507f2f7,"ORDER INSTITUTING PUBLIC
+ADMINISTRATIVE AND CEASE-ANDDESIST PROCEEDINGS PURSUANT TO
+SECTIONS 4C AND 21C OF THE
+SECURITIES EXCHANGE ACT OF 1934
+AND RULE 102(e) OF THE
+COMMISSION’S RULES OF PRACTICE,
+MAKING FINDINGS, AND IMPOSING
+REMEDIAL SANCTIONS AND A CEASEAND-DESIST ORDER
+I.",302
+AAER-4355,"33-11122, 34-96126",2022-10-21,2022,Administrative Proceeding,"[""Mattel, Inc.""]",Public Issuer,"Mattel, Inc.","[""icfr_internal_controls"", ""auditor_independence""]",,,3500000.0,3500000.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2022/33-11122.pdf,raw/files/AAER-4355.pdf,594bbdd52b936e2368da8d50549c1cd30d382f770ca20e833243a50f93acc336,"ORDER INSTITUTING CEASE-ANDDESIST PROCEEDINGS PURSUANT TO
+SECTION 8A OF THE SECURITIES ACT
+OF 1933 AND SECTION 21C OF THE
+SECURITIES EXCHANGE ACT OF 1934,
+MAKING FINDINGS, AND IMPOSING A
+CEASE-AND-DESIST ORDER",359
+AAER-4559,34-102227,2025-01-17,2025,Administrative Proceeding,"[""Celsius Holdings, Inc.""]",Public Issuer,"Celsius Holdings, Inc.","[""expense_or_reserve_manipulation"", ""icfr_internal_controls""]",,,3000000.0,3000000.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 13a-15(a)"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2025/34-102227.pdf,raw/files/AAER-4559.pdf,0ff509fd87d3c81158cced4fa7ebfc6bc48b00d4b06f26d0650451b115579de3,"I.
+The Securities and Exchange Commission (“Commission”) deems it appropriate that ceaseand-desist proceedings be, and hereby are, instituted pursuant to Section 21C of the Securities
+Exchange Act of 1934 (“Exchange Act”), against Celsius Holdings, Inc. (“Celsius” or
+“Respondent”).
+II.
+In anticipation of the institution of these proceedings, Respondent has submitted an Offer
+of Settlement (the “Offer”) which the Commission has determined to accept. Solely",475
+AAER-4411,34-97609,2023-05-26,2023,Administrative Proceeding,"[""Gartner, Inc.""]",Public Issuer,"Gartner, Inc.","[""icfr_internal_controls"", ""books_and_records_fcpa""]",675974.0,180790.0,1600000.0,2456764.0,false,false,true,"[""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2023/34-97609.pdf,raw/files/AAER-4411.pdf,8e1a50439b76240209b82b9a37942d2e1362114b8e22c91e3c3c0d7f04eef0e9,"This matter concerns Gartner’s violations of the anti-bribery, books and records,
+and internal accounting control provisions of the Foreign Corrupt Practices Act of 1977 (“FCPA”),
+as a result of a scheme to obtain and retain business from a South African government entity, the
+South Africa Revenue Service (“SARS”).
+2.
+At the direction of SARS senior officials, a manager of Gartner’s consulting
+segment (the “Gartner Consulting Manager”) authorized Gartner t",1718
+AAER-4532,34-101307,2024-10-11,2024,Administrative Proceeding,"[""Moog Inc.""]",Public Issuer,Moog Inc.,"[""icfr_internal_controls"", ""books_and_records_fcpa""]",504926.0,78889.0,1100000.0,1683815.0,false,false,true,"[""Section 13(a)"", ""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2024/34-101307.pdf,raw/files/AAER-4532.pdf,f42403ebdee29b60b9aea95e56319d0bdc43ad6f6de2a8bd96fbc7d9f067dc77,"This matter concerns violations of the books and records and internal accounting
+controls provisions of the Foreign Corrupt Practices Act of 1977 (“FCPA”) by Moog Inc., a
+global provider of technology used in the aerospace and defense markets, through its wholly
+owned Indian subsidiary, Moog Motion Controls Private Limited (“MMCPL”). Between 2020
+and 2022, employees of the subsidiary bribed a variety of Indian foreign officials to win
+business. These same",1556
+AAER-4425,"33-11206, 34-97829",2023-07-03,2023,Administrative Proceeding,"[""Future FinTech Group Inc.""]",Public Issuer,Future FinTech Group Inc.,"[""icfr_internal_controls"", ""valuation_impairment""]",,,1650000.0,1650000.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-13"", ""Rule 13a-15(a)"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2023/33-11206.pdf,raw/files/AAER-4425.pdf,87b71668823e91c8305676de9f9d18dbff98c9cab88fb783b0181b8764b35dc9,"These proceedings arise out of, and this Order covers, recurring material misstatements in the
+financial statements of Future FinTech Group Inc. (“FTFT”) during a three year period. The
+misstatements included material errors for the carrying amount of investments during the fiscal
+years of 2016, 2017, and 2018 (the “relevant period”). Additionally, as disclosed in FTFT’s filings
+with the Commission, FTFT has had recurring material weaknesses in its Interna",1784
+AAER-4512,"33-11296, 34-100684",2024-08-09,2024,Administrative Proceeding,"[""Ideanomics, Inc. (f/k/a Seven Star Cloud Group, Inc.)"", ""Alfred Poor"", ""Federico Tovar""]",Mixed,"Ideanomics, Inc. (f/k/a Seven Star Cloud Group, Inc.)","[""revenue_recognition"", ""icfr_internal_controls"", ""pcaob_audit_failure"", ""related_party_disclosure""]",,,1550000.0,1550000.0,true,false,false,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-13"", ""Rule 13a-15(a)"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Rule 13b2-1"", ""Rule 13b2-2"", ""Rule 102(e)"", ""Section 4C""]",https://www.sec.gov/files/litigation/admin/2024/33-11296.pdf,raw/files/AAER-4512.pdf,402c027b663253989d33a6d41d105ad3b792c82bdcbe3a3aff1479cad0c88cc6,"In the Matter of
+IDEANOMICS, INC. (f/k/a
+SEVEN STARS CLOUD
+GROUP, INC.),
+ALFRED POOR, AND
+FEDERICO TOVAR.
+Respondents.",311
+AAER-4392,LR-25671,2023-03-21,2023,Litigation Release,"[""Philip R. Jacoby, Jr., et al.""]",Corporate Executive,"Philip R. Jacoby, Jr., et al.","[""financial_reporting_other""]",,,1540000.0,1540000.0,false,false,false,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20"", ""Rule 13b2-2"", ""SOX Section 304""]",https://www.sec.gov/enforcement-litigation/litigation-releases/lr-25671,raw/files/AAER-4392.html,33a5527400623653fd68a7b15ab28304ad450abdbdcb05442018cca6301ee97e,"Securities and Exchange Commission v. Philip R. Jacoby, Jr., et al. , Civil Action No. 17-cv-03230-SAG (D. Md. filed Nov. 2, 2017)",259
+AAER-4417,"33-11202, 34-97651",2023-06-05,2023,Administrative Proceeding,"[""Cantaloupe, Inc. (f/k/a USA Technologies, Inc.)""]",Public Issuer,"Cantaloupe, Inc. (f/k/a USA Technologies, Inc.)","[""revenue_recognition"", ""icfr_internal_controls""]",,,1500000.0,1500000.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2023/33-11202.pdf,raw/files/AAER-4417.pdf,f8f9936a7a3b7ee4e44f43b724eb4e76b69df83bd153052ffc5a6a305287a84f,"This matter concerns improper revenue recognition by USA Technologies, Inc., a
+Malvern, Pennsylvania-based manufacturer and distributor of cashless payment devices beginning
+in the fourth quarter of fiscal year (“FY”) 2017 and continuing through the third quarter of FY
+2018. As a result, USAT filed with the Commission materially misstated financial statements in its
+annual, quarterly, and current reports filed with the Commission during the period.
+2.
+The",1869
+AAER-4402,LR-25700,2023-04-25,2023,Litigation Release,"[""SAExploration Holdings, Inc., et al.""]",Public Issuer,"SAExploration Holdings, Inc., et al.","[""icfr_internal_controls""]",1116987.27,194835.52,,1311822.79,false,false,false,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 13(b)(5)"", ""Rule 13b2-1"", ""Rule 13b2-2""]",https://www.sec.gov/enforcement-litigation/litigation-releases/lr-25700,raw/files/AAER-4402.html,ff02f19d0754ee54c1ebbd7994dd55ea6d77a0c9e653dbc580c9f62cee783466,"Securities and Exchange Commission v. SAExploration Holdings, Inc., et al. , No. 1:20-CV-08423 (S.D.N.Y. filed Oct. 8, 2020)",211
+AAER-4360,"33-11129, 34-96193",2022-11-01,2022,Administrative Proceeding,"[""Koppers Holdings Inc.""]",Public Issuer,Koppers Holdings Inc.,"[""non_gaap_metrics""]",,,1300000.0,1300000.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-11"", ""Rule 12b-20"", ""Regulation G""]",https://www.sec.gov/files/litigation/admin/2022/33-11129.pdf,raw/files/AAER-4360.pdf,98fb8a9d970488f7b2f3d009a80a1c4dc07dbe0ba389dea16671546809930401,"This matter concerns Koppers’ failure to disclose material information about its debt
+reduction efforts that rendered statements it made materially misleading during fiscal year 2019.
+Throughout 2019, Koppers emphasized debt reduction and regularly reported two debt-related
+non-GAAP financial measures – net debt and net leverage ratio – in its press releases for
+quarterly earnings which were attached to its Forms 8-K furnished to the Commission at
+quarterl",1824
+AAER-4452,34-98243,2023-08-30,2023,Administrative Proceeding,"[""Plug Power Inc.""]",Public Issuer,Plug Power Inc.,"[""expense_or_reserve_manipulation"", ""icfr_internal_controls"", ""valuation_impairment""]",,,1250000.0,1250000.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-13"", ""Rule 13a-15(a)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2023/34-98243.pdf,raw/files/AAER-4452.pdf,b937c24f58ca6ebb401dc80cded5fad361d02ac128f530bed91543673bb0317e,"This matter involves financial reporting, accounting, and controls failures by Plug
+Power, a provider of green hydrogen and hydrogen-fuel-cell systems. These failures led to a multiyear restatement of Plug Power’s financial statements concerning, among other things, reported
+assets and liabilities for leases, classification of certain operating costs, and loss accruals for
+service contracts.
+2.
+From 2018 through the third quarter of 2020, Plug Power failed",1588
+AAER-4465,34-98611,2023-09-28,2023,Administrative Proceeding,"[""TAL Education Group""]",Public Issuer,TAL Education Group,"[""icfr_internal_controls""]",,,1250000.0,1250000.0,false,false,true,"[""Section 13(a)"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2023/34-98611.pdf,raw/files/AAER-4465.pdf,ef342982448c32022ebaa1a4b2be4918bdf9734d981378c3deba9185166bd5cc,"This matter concerns violations of the periodic reporting, books and records, and
+internal accounting controls provisions of the federal securities laws by TAL, a foreign private
+issuer headquartered in the People’s Republic of China (“PRC”), during the first three quarters of
+its 2020 fiscal year. 2
+2.
+These violations stemmed from deceptive conduct by persons then working at the
+TAL subsidiary operating TAL’s “Light Class” Business Line, who, at the dire",1730
+AAER-4502,"34-100165, IA-6607, IC-35195",2024-05-17,2024,Administrative Proceeding,"[""Varun Aggarwal, CPA""]",Audit Firm or CPA,"Varun Aggarwal, CPA","[""pcaob_audit_failure""]",1100948.0,90349.0,,1191297.0,true,false,true,"[""Rule 102(e)"", ""Section 4C""]",https://www.sec.gov/files/litigation/admin/2024/34-100165.pdf,raw/files/AAER-4502.pdf,44e8dfd3e12acc5aab2ec040f0958146396d892b8c42eeb930a69f9bdc7efbe1,"These proceedings arise from Respondent’s conduct in his role as the head
+of internal audit and information technology (“IT”) for a registered investment adviser,
+referred to in this Order as “Adviser A,” from at least January 2011 through February 2022
+(the “Relevant Period”). During the Relevant Period, Respondent engaged in fraudulent
+conduct involving irregular billing practices that harmed three Real Estate Investment
+Trusts (REITs) advised by Adviser",2830
+AAER-4438,34-98118,2023-08-14,2023,Administrative Proceeding,"[""Crowe U.K. LLP"", ""Nigel D. Bostock, FCA"", ""Matthew C. Stallabrass, FCA""]",Mixed,Crowe U.K. LLP,"[""revenue_recognition"", ""pcaob_audit_failure""]",187740.0,28104.0,785000.0,1000844.0,true,false,true,"[""Section 13(a)"", ""Rule 102(e)"", ""Section 4C"", ""Rule 2-02(b) (Reg S-X)"", ""PCAOB Auditing Standards""]",https://www.sec.gov/files/litigation/admin/2023/34-98118.pdf,raw/files/AAER-4438.pdf,f21f5429f7aebe6a52361c0be2d07aee0f51ab517c6964986bc8ac82dbebdcde,"These proceedings arise out of Crowe U.K.’s deficient audit of Akazoo
+Limited’s (“Old Akazoo”) 2018 financial statements (“2018 Audit”) in connection with Old
+Akazoo’s business combination with a special purpose acquisition company (“the SPAC”).
+Crowe U.K. audited Old Akazoo’s financial statements for the years ended 2016 through
+2018 subject to PCAOB standards. The SPAC included Crowe U.K.’s audit report
+containing an unqualified opinion dated June 7, 201",2631
+AAER-4604,"33-11450, 34-106568",2026-10-01,2026,Administrative Proceeding,"[""Latch, Inc.""]",Public Issuer,"Latch, Inc.","[""revenue_recognition"", ""expense_or_reserve_manipulation"", ""icfr_internal_controls""]",,,1000000.0,1000000.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2026/33-11450.pdf,raw/files/AAER-4604.pdf,09750d96d65c87cf00f9d5a37864200d154d00a91be339f5949de520a19d3a80,"These proceedings arise out of revenue recognition errors by Respondent, a
+Missouri-based manufacturer of smart access hardware and software products, that spanned from
+at least January 2019 through March 2022 (the “Relevant Period”). Respondent became a public
+company through a June 2021 business combination (the “De-SPAC Transaction”) with a special
+purpose acquisition company (the “SPAC”) that resulted in Respondent obtaining approximately
+$450 million",1762
+AAER-4603,LR-26657,2026-09-30,2026,Litigation Release,"[""Travel + Leisure Co.""]",Corporate Executive,Travel + Leisure Co.,"[""expense_or_reserve_manipulation"", ""non_gaap_metrics""]",,,975000.0,975000.0,false,false,false,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20""]",https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26657,raw/files/AAER-4603.html,b8a1079fe4078186af9a3321ccdc70672395844ba2295282bf1b92d3591bcf31,"On September 30, 2026, the Securities and Exchange Commission filed a settled action against Travel + Leisure Co., the world’s largest timeshare company, for making misstatements and misleading disclosures about two undisclosed projects affecting certain performance measures concerning its timeshare loan portfolio.",492
+AAER-4440,"33-11222, 34-98131",2023-08-15,2023,Administrative Proceeding,"[""Ault Alliance, et al.""]",Corporate Executive,"Ault Alliance, et al.","[""revenue_recognition"", ""icfr_internal_controls"", ""related_party_disclosure""]",75000.0,10504.0,870720.0,956224.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 13a-15(a)"", ""Rule 12b-20"", ""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Rule 13b2-1""]",https://www.sec.gov/files/litigation/admin/2023/33-11222.pdf,raw/files/AAER-4440.pdf,d0e6be5a14f10a1a04672ef34af75548cb8ebc8ecac04066bad1cd37dcf2a4f4,"This matter involves material misstatements regarding certain businesses of AAI,
+the failure to disclose interests in related person transactions, improper recording of purported
+consulting services, erroneous accounting of investments, and the failure to maintain accounting
+and disclosure controls.
+2.
+In 2018 and 2019, AAI, a holding company based in Las Vegas, Nevada, and its
+Executive Chairman and then-Chief Executive Officer (“CEO”), Ault, made materia",2206
+AAER-4520,LR-26112,2024-09-18,2024,Litigation Release,"[""Prager Metis CPAs, LLC""]",Audit Firm or CPA,"Prager Metis CPAs, LLC","[""financial_reporting_other""]",,,745000.0,745000.0,false,false,false,"[""Section 17(a)""]",https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26112,raw/files/AAER-4520.html,ffb817ae897c07c10c43e28d4a6b9984db051b33024a87acfcba783a465616c5,"The Securities and Exchange Commission today announced that Prager Metis CPAs, LLC (Prager) agreed to pay $745,000 to resolve an action alleging misconduct in its audits of the now-defunct crypto asset trading platform FTX Trading Ltd. (FTX).",392
+AAER-4600,34-106344,2026-09-11,2026,Administrative Proceeding,"[""Dada Nexus Limited""]",Public Issuer,Dada Nexus Limited,"[""revenue_recognition"", ""icfr_internal_controls""]",,,500000.0,500000.0,false,false,true,"[""Section 13(a)"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2026/34-106344.pdf,raw/files/AAER-4600.pdf,24ef2d96704ed2d7b80df54dabe4eef0df5aa1f190f494dccddfbd7c68b4c00a,"ORDER INSTITUTING CEASE-ANDDESIST PROCEEDINGS PURSUANT TO
+SECTION 21C OF THE SECURITIES
+EXCHANGE ACT OF 1934, MAKING
+FINDINGS, AND IMPOSING A CEASEAND-DESIST ORDER",309
+AAER-4511,34-100419,2024-06-25,2024,Administrative Proceeding,"[""Robert J. Schettino""]",Corporate Executive,Robert J. Schettino,"[""pcaob_audit_failure""]",198566.0,38815.0,198566.0,435947.0,true,true,true,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 15(d)"", ""Rule 102(e)"", ""Section 4C""]",https://www.sec.gov/files/litigation/admin/2024/34-100419.pdf,raw/files/AAER-4511.pdf,694ad8a4b32706ffb941f0440583b0f7b036b0a0159218468edb55de249dd796,"This matter involves insider trading by Schettino in the securities of Napco Security
+Technologies, Inc. (“NAPCO”) in advance of the February 3, 2020 announcement of NAPCO’s
+financial results for its fiscal quarter ended December 31, 2019 (the “Announcement”). Schettino
+obtained material nonpublic information (“MNPI”) about NAPCO’s financial results through his
+role as NAPCO’s Vice President of Finance and Controller. On January 17, 2020, in violation of
+h",2590
+AAER-4514,34-100845,2024-08-28,2024,Administrative Proceeding,"[""National Energy Services Reunited Corp.""]",Public Issuer,National Energy Services Reunited Corp.,"[""expense_or_reserve_manipulation"", ""icfr_internal_controls""]",,,400000.0,400000.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-15(a)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2024/34-100845.pdf,raw/files/AAER-4514.pdf,96ed3778930085b3344c318e67c8a3548811219346016790612034c6d3f8eb27,"This matter involves financial reporting, accounting, and controls failures by
+National Energy, a former special purpose acquisition company (“SPAC”). National Energy
+became an operating company in 2018 when it acquired two oilfield-services companies located
+in the Middle East and North Africa (collectively, the “target companies” or National Energy’s
+wholly owned “subsidiaries”). Several years later, National Energy identified significant
+deficiencies in",1645
+AAER-4441,"33-11223, 34-98132",2023-08-15,2023,Administrative Proceeding,"[""Malvern Bancorp, Inc."", ""Joseph D. Gangemi""]",Mixed,"Malvern Bancorp, Inc.","[""expense_or_reserve_manipulation"", ""icfr_internal_controls"", ""valuation_impairment""]",,,390000.0,390000.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2023/33-11223.pdf,raw/files/AAER-4441.pdf,7cbf5c4c72c69172f5fe6158ef956e4d849cf9ed940f16a89c04a40201bb5046,"ORDER INSTITUTING CEASE-ANDDESIST PROCEEDINGS PURSUANT TO
+SECTION 8A OF THE SECURITIES ACT
+OF 1933 AND SECTION 21C OF THE
+SECURITIES EXCHANGE ACT OF 1934,
+MAKING FINDINGS, AND IMPOSING A
+CEASE-AND-DESIST ORDER",375
+AAER-4557,34-102225,2025-01-17,2025,Administrative Proceeding,"[""Singularity Future Technology, Ltd.""]",Public Issuer,"Singularity Future Technology, Ltd.","[""revenue_recognition"", ""icfr_internal_controls"", ""related_party_disclosure""]",,,350000.0,350000.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-13"", ""Rule 13a-15(a)"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2025/34-102225.pdf,raw/files/AAER-4557.pdf,8f01de5b1ef56bb64177d9f2a0dc3a7c8418457e206bc7f0e36aa467ae410426,"This matter involves financial reporting, accounting, books and records, and
+controls violations by Singularity, a shipping and logistics company that has also sought to expand
+its operations into digital assets. In each of its past eight fiscal years, Singularity has disclosed that
+its internal control over financial reporting (“ICFR”) and disclosure controls and procedures
+(“DCP”) were ineffective and reported multiple material weaknesses. These ineffect",1629
+AAER-4612,34-107174,2026-12-15,2026,Administrative Proceeding,"[""Feng \""Jason\"" Liu, CPA""]",Audit Firm or CPA,"Feng ""Jason"" Liu, CPA","[""pcaob_audit_failure""]",,,344274.0,344274.0,true,false,true,"[""Section 10(b)"", ""Rule 10b-5"", ""Rule 102(e)"", ""Section 4C""]",https://www.sec.gov/files/litigation/admin/2026/34-107174.pdf,raw/files/AAER-4612.pdf,2c5797cfcde9a2da046cebdbf5e0b43ac174b8d65e2f56b92786a5362a28b87a,"ORDER INSTITUTING PUBLIC
+ADMINISTRATIVE AND CEASEAND-DESIST PROCEEDINGS PURSUANT TO
+SECTIONS 4C AND 21C OF THE SECURITIES
+EXCHANGE ACT OF 1934 AND RULE 102(e)
+OF THE COMMISSION’S RULES OF
+PRACTICE, MAKING FINDINGS, AND
+IMPOSING REMEDIAL SANCTIONS AND A
+CEASE-AND-DESIST ORDER",312
+AAER-4555,"33-11353, 34-102195",2025-01-14,2025,Administrative Proceeding,"[""DMK Pharmaceuticals Corporation (f/k/a Adamis Pharmaceuticals Corporation)"", ""Robert O. Hopkins""]",Mixed,DMK Pharmaceuticals Corporation (f/k/a Adamis Pharmaceuticals Corporation),"[""revenue_recognition"", ""icfr_internal_controls"", ""pcaob_audit_failure""]",313613.0,20701.0,,334314.0,true,true,true,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-13"", ""Rule 12b-20"", ""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 13(b)(5)"", ""Rule 13b2-1"", ""Rule 13b2-2"", ""Rule 102(e)"", ""Section 4C""]",https://www.sec.gov/files/litigation/admin/2025/33-11353.pdf,raw/files/AAER-4555.pdf,6da58d9e9ef154700d04ba9185efbf8b264abf4a40b18a1970a0aa8f25b76b69,"These proceedings arise out of an accounting and disclosure fraud case concerning
+DMK Pharmaceuticals Corporation f/k/a Adamis Pharmaceuticals Corporation (“DMK
+Pharmaceuticals” or “Adamis”) and Robert O. Hopkins, its former Chief Financial Officer.
+2.
+From 2016 through 2021, Adamis and Hopkins generated a material percentage of
+the company’s revenues through illegal prescriptions written by a veterinarian who was
+compensated under a sham consulting agreem",2689
+AAER-4549,34-101972,2024-12-19,2024,Administrative Proceeding,"[""Davidson & Company LLP, et al.""]",Audit Firm or CPA,"Davidson & Company LLP, et al.","[""pcaob_audit_failure"", ""auditor_independence""]",,,310000.0,310000.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-13"", ""Rule 2-01 (Reg S-X)"", ""Rule 2-02(b) (Reg S-X)"", ""PCAOB Auditing Standards""]",https://www.sec.gov/files/litigation/admin/2024/34-101972.pdf,raw/files/AAER-4549.pdf,3266ff4268c9f275122928e8ca0a04d9f25c6bd0d1b1b2a341eb3b75aa0a2d44,"This matter involves violations of auditor independence rules and Public Company
+Accounting Oversight Board (“PCAOB”) Auditing Standards resulting from repeated failures by
+Davidson and several of its audit partners to comply with audit partner rotation requirements
+during the course of their engagement as the independent auditor for nine issuer clients between
+2019 and 2023 (“relevant time period”). These failures resulted in Davidson’s issuance of audit",1762
+AAER-4453,"34-98272, IA-6393",2023-09-01,2023,Administrative Proceeding,"[""SQN Capital Management, LLC"", ""Jeremiah Silkowski""]",Corporate Executive,"SQN Capital Management, LLC","[""financial_reporting_other""]",,,300000.0,300000.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-13"", ""Section 15(d)""]",https://www.sec.gov/files/litigation/admin/2023/34-98272.pdf,raw/files/AAER-4453.pdf,d2cdc137b85f5a89577c698ccc1c5f85f858d86c135b71bc27104265b5de070d,"I.
+The Securities and Exchange Commission (“Commission”) deems it appropriate and in the
+public interest that public administrative and cease-and-desist proceedings be, and hereby are,
+instituted pursuant to Section 21C of the Securities Exchange Act of 1934 (“Exchange Act”) and
+Sections 203(e), 203(f) and 203(k) of the Investment Advisers Act of 1940 (“Advisers Act”)
+against SQN Capital Management, LLC (“SQN Capital”) and Jeremiah Silkowski (“Silkowski”)",696
+AAER-4571,LR-26334,2025-06-24,2025,Litigation Release,"[""Edward O’Donnell"", ""Victor Bozzo""]",Corporate Executive,Edward O’Donnell,"[""revenue_recognition""]",285000.0,,,285000.0,false,false,false,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 13(b)(5)"", ""Rule 13b2-1"", ""Rule 13b2-2""]",https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26334,raw/files/AAER-4571.html,4954415c0c564936cc01f92e2548bd1bda1df406c0e0d633454519f685c0147b,"On May 12, 2025, the Securities and Exchange Commission obtained final judgments against Edward O’Donnell and Victor Bozzo, the former Chief Financial Officer and former Chief Commercial Officer, respectively, of New York–based telecommunications company Pareteum Corp., for their roles in a revenue recognition scheme. The entry of these final judgments concludes the SEC’s litigation in this matter.",395
+AAER-4474,LR-25902,2023-11-22,2023,Litigation Release,"[""SAExploration Holdings, Inc., et al.""]",Public Issuer,"SAExploration Holdings, Inc., et al.","[""icfr_internal_controls""]",219940.0,41763.0,,261703.0,false,false,false,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 13(b)(5)"", ""Rule 13b2-1"", ""Rule 13b2-2""]",https://www.sec.gov/enforcement-litigation/litigation-releases/lr-25902,raw/files/AAER-4474.html,634b1e6f57512a752ef514e7f11f704e5b68d7a3134cbf2c70c1c4cf20a98af9,"U.S. SECURITIES AND EXCHANGE COMMISSION Litigation Release No. 25902 / November 22, 2023 Accounting and Auditing Enforcement No. 4474 / November 22, 2023",60
+AAER-4428,"33-11209, 34-97836",2023-07-05,2023,Administrative Proceeding,"[""Co-Diagnostics, Inc.""]",Public Issuer,"Co-Diagnostics, Inc.","[""icfr_internal_controls"", ""related_party_disclosure""]",,,250000.0,250000.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-15(a)"", ""Rule 12b-20"", ""Section 13(b)(2)(A)""]",https://www.sec.gov/files/litigation/admin/2023/33-11209.pdf,raw/files/AAER-4428.pdf,40c2cb461444455afa190b514c5f62e5f2664654e2156ff8af9479c405fd5b85,"I.
+The Securities and Exchange Commission (“Commission”) deems it appropriate that ceaseand-desist proceedings be, and hereby are, instituted pursuant to Section 8A of the Securities Act
+of 1933 (“Securities Act”) and Section 21C of the Securities Exchange Act of 1934 (“Exchange
+Act”), against Co-Diagnostics, Inc. (“Co-Diagnostics” or “Respondent”).
+II.
+In anticipation of the institution of these proceedings, Respondent has submitted an Offer
+of Settlement",565
+AAER-4521,IA-6712,2024-09-20,2024,Administrative Proceeding,"[""Closed Loop Partners, LLC""]",Public Issuer,"Closed Loop Partners, LLC","[""financial_reporting_other""]",,,250000.0,250000.0,false,false,true,[],https://www.sec.gov/files/litigation/admin/2024/ia-6712.pdf,raw/files/AAER-4521.pdf,0d91c90735e407f6a127f86130508731612f33d3af3343cbba8d5d528fa14f90,"I.
+The Securities and Exchange Commission (“Commission”) deems it appropriate and in the
+public interest that public administrative and cease-and-desist proceedings be, and hereby are,
+instituted pursuant to Sections 203(e) and 203(k) of the Investment Advisers Act of 1940
+(“Advisers Act”) against Closed Loop Partners, LLC (“Closed Loop,” or the “Respondent”).
+II.
+In anticipation of the institution of these proceedings, the Respondent has submitted an
+Offe",538
+AAER-4418,34-97685,2023-06-09,2023,Administrative Proceeding,"[""Boyle CPA, LLC"", ""Robert Allan Boyle, CPA""]",Audit Firm or CPA,"Boyle CPA, LLC","[""expense_or_reserve_manipulation"", ""pcaob_audit_failure""]",166581.0,10282.0,50000.0,226863.0,true,false,true,"[""Section 13(a)"", ""Rule 13a-1"", ""Section 15(d)"", ""Rule 102(e)"", ""Section 4C"", ""Rule 2-02(b) (Reg S-X)"", ""PCAOB Auditing Standards""]",https://www.sec.gov/files/litigation/admin/2023/34-97685.pdf,raw/files/AAER-4418.pdf,bf8a8de63393796f21095d381760f0797aaaac50456ead8225e5423ba96ad670,"This matter involves improper professional conduct by Boyle CPA and R. Boyle,
+its sole member and employee, in conducting multiple audits of seven public issuers - Client A,
+Client B, Client C, Client D, Client E, Client F, and Client G (collectively, “Issuer Clients”).
+2.
+From January 2020 through April 2022 (“relevant period”), Respondents failed to
+comply with the professional standards of the Public Company Accounting Oversight Board
+(“PCAOB”) in condu",2647
+AAER-4609,34-107076,2026-12-08,2026,Administrative Proceeding,"[""WWC, P.C."", ""Patrick Man Shun Wong, CPA""]",Audit Firm or CPA,"WWC, P.C.","[""pcaob_audit_failure"", ""related_party_disclosure""]",,,220000.0,220000.0,true,false,true,"[""Rule 102(e)"", ""Section 4C"", ""Rule 2-02(b) (Reg S-X)"", ""Rule 2-06 (Reg S-X)"", ""PCAOB Auditing Standards""]",https://www.sec.gov/files/litigation/admin/2026/34-107076.pdf,raw/files/AAER-4609.pdf,bdc926494c267b662dafb8c58f9fd6a4432b42c85fb3f8e57733e6f246875844,"This matter concerns Respondents’ audit of Sangrix Inc. (formerly known as Bit
+Origin Ltd.) (“Bit Origin”), a U.S.-listed company then based in China, for the fiscal year ended
+June 30, 2022 (the “2022 Audit”). Respondents failed to perform required related-party procedures,
+obtain sufficient audit evidence, exercise due professional care and professional skepticism, and
+Wong failed to supervise the engagement properly. Nevertheless, WWC issued an audit re",2898
+AAER-4551,34-101988,2024-12-19,2024,Administrative Proceeding,"[""Deepak Sharma""]",Corporate Executive,Deepak Sharma,"[""icfr_internal_controls"", ""books_and_records_fcpa""]",130835.0,53762.0,,184597.0,false,false,true,"[""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 13(b)(5)"", ""Rule 13b2-1"", ""Section 30A (FCPA)""]",https://www.sec.gov/files/litigation/admin/2024/34-101988.pdf,raw/files/AAER-4551.pdf,15998a9decc964dacfd957bef75f91efb679a36d5f816040371ebb5155ffed8b,"This matter concerns violations of the anti-bribery, books and records, and internal
+accounting controls provisions of the Foreign Corrupt Practices Act of 1977 (the “FCPA”) by AAR,
+a provider of aviation products and services, arising from two separate bribery schemes. One
+scheme was in connection with the sale of two Airbus A330 aircraft to Nepal Airlines Corporation
+(“Nepal Airlines”), a government-owned airline, and the second was in connection with th",1546
+AAER-4464,IA-6438,2023-09-28,2023,Administrative Proceeding,"[""Forepont Capital LLC""]",Corporate Executive,Forepont Capital LLC,"[""financial_reporting_other""]",,,150000.0,150000.0,false,false,true,[],https://www.sec.gov/files/litigation/admin/2023/ia-6438.pdf,raw/files/AAER-4464.pdf,4e7b81f6c121eeb6c2906bf82f2e98163cba98660dae43b1105658b9b3249e97,"I.
+The Securities and Exchange Commission (“Commission”) deems it appropriate and in the
+public interest that public administrative and cease-and-desist proceedings be, and hereby are,
+instituted pursuant to Sections 203(e) and 203(k) of the Investment Advisers Act of 1940
+(“Advisers Act”) against Forepont Capital LLC (“Forepont,” or the “Respondent”).
+II.
+In anticipation of the institution of these proceedings, the Respondent has submitted an
+Offer of Set",534
+AAER-4419,34-97740,2023-06-16,2023,Administrative Proceeding,"[""David Dickson"", ""Stuart Andrew Spence""]",Corporate Executive,David Dickson,"[""revenue_recognition"", ""icfr_internal_controls""]",,,140000.0,140000.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Rule 13b2-1""]",https://www.sec.gov/files/litigation/admin/2023/34-97740.pdf,raw/files/AAER-4419.pdf,91205badb3bafdfccaecbf895b5829c9459028c70e7e3d5b1f1b57773c0bb841,"These proceedings arise out of Respondents’ role in the approval of an estimateat-completion (“EAC”) loss forecast recorded by McDermott International Inc. (“McDermott”)
+for its Cameron LNG project (“Cameron” or the “Cameron Project”) for the second quarter of
+2018 (“Q2 2018”) and related disclosures concerning Cameron. Then McDermott CEO David
+Dickson and then CFO Stuart Spence approved a $490 million loss for the Q2 2018 Cameron
+EAC even though it was de",1689
+AAER-4377,34-96960,2023-02-22,2023,Administrative Proceeding,"[""African Gold Acquisition Corp.""]",Public Issuer,African Gold Acquisition Corp.,"[""icfr_internal_controls""]",,,103591.0,103591.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-13"", ""Rule 13a-15(a)"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)""]",https://www.sec.gov/files/litigation/admin/2023/34-96960.pdf,raw/files/AAER-4377.pdf,1db5c083d3ef3fb9a7aca5b2db7749891f2cbabfe373cbb629ac3817260c8112,"I.
+The Securities and Exchange Commission (“Commission”) deems it appropriate that ceaseand-desist proceedings be, and hereby are, instituted pursuant to Section 21C of the Securities
+Exchange Act of 1934 (“Exchange Act”), against African Gold Acquisition Corp. (“African Gold”
+or “Respondent”).
+II.
+In anticipation of the institution of these proceedings, Respondent has submitted an Offer
+of Settlement (the “Offer”) which the Commission has determined to ac",484
+AAER-4352,LR-25549,2022-10-04,2022,Litigation Release,"[""Steven H. Davis, et. al""]",Corporate Executive,"Steven H. Davis, et. al","[""financial_reporting_other""]",86250.0,8779.71,,95029.71,true,false,false,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 17(a)""]",https://www.sec.gov/enforcement-litigation/litigation-releases/lr-25549,raw/files/AAER-4352.html,5b9076554b645a3cc273bb1f09b3eac21deb9f55c66f33d58a97d252b05722ee,"Securities and Exchange Commission v. Steven H. Davis, et. al , Civil Action No. 14-cv-01528 (S.D.N.Y.)",233
+AAER-4378,34-96961,2023-02-22,2023,Administrative Proceeding,"[""Alan A. Tucker""]",Audit Firm or CPA,Alan A. Tucker,"[""financial_reporting_other""]",,,75000.0,75000.0,true,true,true,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 15(d)"", ""Rule 102(e)""]",https://www.sec.gov/files/litigation/admin/2023/34-96961.pdf,raw/files/AAER-4378.pdf,e59a51847c7c8362739fdc40a09bad241a918588eae32a4fa877f4500aaeb2aa,"This matter involves violations of the federal securities laws by Tucker, acting on behalf of
+Enviro Impact Resources, Inc., then known as Industry Source Consulting, Inc. (“INSO” or the
+“Company”). INSO is a public company that posts annual and quarterly disclosure statements
+(“Reports”) through a publicly-available website maintained by OTC Markets Group, Inc. (“OTC
+Markets”). In early 2021, Tucker acquired a controlling shareholder interest in INSO, and",2519
+AAER-4415,"33-11200, 34-97649",2023-06-05,2023,Administrative Proceeding,"[""Michael K. Lawlor""]",Corporate Executive,Michael K. Lawlor,"[""revenue_recognition"", ""icfr_internal_controls""]",,,75000.0,75000.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Rule 13b2-1""]",https://www.sec.gov/files/litigation/admin/2023/33-11200.pdf,raw/files/AAER-4415.pdf,6d20925283b6983e2121d486cae07305446d8546cfc709bf8ab8507850f31926,"This matter arises from Michael K. Lawlor’s role in the improper revenue
+recognition practices by USA Technologies, Inc., the predecessor entity of Cantaloupe, Inc.,
+(“USAT”), between the fourth quarter fiscal year-end (“FY”) 2017 and third quarter-end FY 2018.
+As a result, USAT, a Malvern, Pennsylvania-based manufacturer and distributor of cashless
+payment devices, filed with the Commission materially misstated financial statements in its annual,
+quarterl",1773
+AAER-4421,34-97760,2023-06-20,2023,Administrative Proceeding,"[""Jeffery D. Ansell""]",Corporate Executive,Jeffery D. Ansell,"[""financial_reporting_other""]",,,75000.0,75000.0,false,false,true,"[""Section 13(b)(2)(A)""]",https://www.sec.gov/files/litigation/admin/2023/34-97760.pdf,raw/files/AAER-4421.pdf,ceeaf59683350c8ae059a5a9432ff612fa6ba8a95e10624fced996679b0a252b,"This matter arises from Jeffery D. Ansell’s role in Stanley Black & Decker, Inc.’s
+(“SBD”) failure to disclose in its definitive proxy statements certain perquisites and personal
+benefits that it provided to Ansell from 2017 through 2020, while he was a senior officer at SBD.
+As a result of his conduct, Ansell caused SBD to violate Sections 13(b)(2)(A) and 14(a) of the
+Exchange Act and Rule 14a-3 thereunder.
+Respondent
+2.
+Respondent Jeffery D. Ansell was E",1771
+AAER-4429,"33-11210, 34-97837",2023-07-05,2023,Administrative Proceeding,"[""Dwight H. Egan""]",Corporate Executive,Dwight H. Egan,"[""icfr_internal_controls"", ""related_party_disclosure""]",,,75000.0,75000.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 12b-20"", ""Section 13(b)(2)(A)""]",https://www.sec.gov/files/litigation/admin/2023/33-11210.pdf,raw/files/AAER-4429.pdf,69e0bb2c626ab7f8b13939f487c62a67b9883aba84994049bcd0a3a45c61890e,"ORDER INSTITUTING CEASE-ANDDESIST PROCEEDINGS PURSUANT TO
+SECTION 8A OF THE SECURITIES ACT
+OF 1933 AND SECTION 21C OF THE
+SECURITIES EXCHANGE ACT OF 1934,
+MAKING FINDINGS, AND IMPOSING A
+CEASE-AND-DESIST ORDER
+I.",350
+AAER-4458,34-98352,2023-09-12,2023,Administrative Proceeding,"[""Alfonse Gregory Giugliano, CPA""]",Audit Firm or CPA,"Alfonse Gregory Giugliano, CPA","[""pcaob_audit_failure""]",,,75000.0,75000.0,false,false,true,"[""Rule 102(e)"", ""Section 4C"", ""Rule 2-02(b) (Reg S-X)"", ""PCAOB Auditing Standards""]",https://www.sec.gov/files/litigation/admin/2023/34-98352.pdf,raw/files/AAER-4458.pdf,c2edaf2fcebc6b1feec0e1ff45385aee942410b774fefea17f7750046b808040,"ORDER INSTITUTING PUBLIC
+ADMINISTRATIVE AND CEASE-ANDDESIST PROCEEDINGS, PURSUANT TO
+SECTIONS 4C AND 21C OF THE
+SECURITIES EXCHANGE ACT OF 1934,
+AND RULE 102(e) OF THE
+COMMISSION’S RULES OF PRACTICE,
+MAKING FINDINGS, AND IMPOSING
+REMEDIAL SANCTIONS AND A CEASEAND-DESIST ORDER
+I.",321
+AAER-4517,IA-6691,2024-09-10,2024,Administrative Proceeding,"[""Hi2 Investment Management, LLC""]",Corporate Executive,"Hi2 Investment Management, LLC","[""financial_reporting_other""]",,,75000.0,75000.0,false,false,true,[],https://www.sec.gov/files/litigation/admin/2024/ia-6691.pdf,raw/files/AAER-4517.pdf,e34f507f27b5a829d3b20e1a6ad948c90d47d6cfe1e1b09df5ce4f7152a68129,"I.
+The Securities and Exchange Commission (“Commission”) deems it appropriate and in the
+public interest that public administrative and cease-and-desist proceedings be, and hereby are,
+instituted pursuant to Sections 203(e) and 203(k) of the Investment Advisers Act of 1940
+(“Advisers Act”) against Hi2 Investment Management, LLC (“Hi2 Manager” or “Respondent”).
+II.
+In anticipation of the institution of these proceedings, Respondent has submitted an Offer
+of",544
+AAER-4533,"33-11317, 34-101308",2024-10-11,2024,Administrative Proceeding,"[""Robert H. Turner""]",Corporate Executive,Robert H. Turner,"[""revenue_recognition""]",,,75000.0,75000.0,false,false,true,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""SOX Section 304""]",https://www.sec.gov/files/litigation/admin/2024/33-11317.pdf,raw/files/AAER-4533.pdf,ceb4d5920cec123783cd5fc85ae8cb7d4f2970e6c48b3e916acf8d589e96afb4,"This proceeding concerns Turner’s role in connection with accounting and
+disclosure fraud by Pareteum Corporation (“Pareteum” or the “Company”), a telecommunications
+company, spanning from 2018 through mid-2019 (the “Relevant Period”). During this time,
+Pareteum’s public filings materially overstated revenue by approximately $12 million for fiscal year
+2018 (60% of the ultimately restated revenue), and by approximately $30 million for the first and
+second",1822
+AAER-4435,"33-11219, 34-98065",2023-08-07,2023,Administrative Proceeding,"[""Lawrence K. White, CPA""]",Audit Firm or CPA,"Lawrence K. White, CPA","[""pcaob_audit_failure""]",,,60000.0,60000.0,true,false,true,"[""Section 17(a)"", ""Rule 102(e)"", ""Section 4C""]",https://www.sec.gov/files/litigation/admin/2023/33-11219.pdf,raw/files/AAER-4435.pdf,2e03273530a692b598d5015bb259103ea196ad27edee148d1808d0df9af8911c,"This matter involves violations of the federal securities laws by White, acting as the parttime CFO of Outstanding Real Estate Solutions, Inc. (“ORES”). ORES is a Texas-based company
+that claimed to specialize in fixing and flipping mobile homes on behalf of investors. Rather than
+spend investor funds on purchasing, refurbishing, and reselling mobile homes, ORES paid investor
+returns with other investors’ funds and misappropriated investor funds by paying undisclosed sales
+1",2115
+AAER-4444,34-98190,2023-08-22,2023,Administrative Proceeding,"[""Alpine 4 Holdings, Inc.""]",Public Issuer,"Alpine 4 Holdings, Inc.","[""financial_reporting_other""]",,,60000.0,60000.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-13""]",https://www.sec.gov/files/litigation/admin/2023/34-98190.pdf,raw/files/AAER-4444.pdf,d4cc00e3d9ab5596fe007edae7480499cbbd10d78fa5a792f9ca044c2f2abf7c,"These proceedings arise out of the violation of Exchange Act Rule 12b-25, which
+requires that issuers of a security registered pursuant to Section 12 of the Exchange Act that fail to
+file timely a periodic report shall file a Form 12b-25 “Notification of Late Filing,” commonly
+known as “Form NT,” which contains, among other things, reasonable detail as to why the issuer’s
+periodic report could not be filed on time and an explanation of any anticipated, sig",1581
+AAER-4446,34-98192,2023-08-22,2023,Administrative Proceeding,"[""Omnia Wellness Inc.""]",Public Issuer,Omnia Wellness Inc.,"[""financial_reporting_other""]",,,60000.0,60000.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13""]",https://www.sec.gov/files/litigation/admin/2023/34-98192.pdf,raw/files/AAER-4446.pdf,aa5a87ac908b65c0d5a1cdc74c2593bc5f0bd66b790d75f146d43ba07f6c0cc7,"These proceedings arise out of the violation of Exchange Act Rule 12b-25, which
+requires that issuers of a security registered pursuant to Section 12 of the Exchange Act that fail to
+file timely a periodic report shall file a Form 12b-25 “Notification of Late Filing,” commonly
+known as “Form NT,” which contains, among other things, reasonable detail as to why the issuer’s
+periodic report could not be filed on time and an explanation of any anticipated, sig",1572
+AAER-4448,34-98194,2023-08-22,2023,Administrative Proceeding,"[""Vivic Corp.""]",Public Issuer,Vivic Corp.,"[""financial_reporting_other""]",,,60000.0,60000.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13""]",https://www.sec.gov/files/litigation/admin/2023/34-98194.pdf,raw/files/AAER-4448.pdf,836a860873f545e524fb18018a46c1382440103a376367ca995a06ef3ec3f434,"These proceedings arise out of the violation of Exchange Act Rule 12b-25, which
+requires that issuers of a security registered pursuant to Section 12 of the Exchange Act that fail to
+file timely a periodic report shall file a Form 12b-25 “Notification of Late Filing,” commonly
+known as “Form NT,” which contains, among other things, reasonable detail as to why the issuer’s
+periodic report could not be filed on time and an explanation of any anticipated, sig",1557
+AAER-4399,LR-25690,2023-04-10,2023,Litigation Release,"[""Bobby Peavler"", ""William Eric Meek""]",Corporate Executive,Bobby Peavler,"[""valuation_impairment""]",,,50000.0,50000.0,false,false,false,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Rule 13b2-2""]",https://www.sec.gov/enforcement-litigation/litigation-releases/lr-25690,raw/files/AAER-4399.html,dcbff8432ab56bb1ac4d7c66bf7c27f7790770b9593e6acf36011e0ce8542cb7,"The Securities and Exchange Commission today announced the resolution of its accounting fraud action against former Celadon Group Inc. executives William Eric Meek and Bobby Peavler. Meek and Peavler agreed, without admitting or denying the allegations, to the entry of a final judgment that requires them to each pay a $50,000 civil penalty and bars them from acting as an officer or director of a public company for a period of three years.",437
+AAER-4445,34-98191,2023-08-22,2023,Administrative Proceeding,"[""David D. Brooks, CPA""]",Audit Firm or CPA,"David D. Brooks, CPA","[""pcaob_audit_failure""]",,,50000.0,50000.0,true,false,true,"[""Rule 102(e)"", ""Section 4C"", ""Rule 2-01 (Reg S-X)"", ""Rule 2-02(b) (Reg S-X)"", ""PCAOB Auditing Standards""]",https://www.sec.gov/files/litigation/admin/2023/34-98191.pdf,raw/files/AAER-4445.pdf,50abda3c897ad9ead76b51aaf1eb73c5182eeaef1d024bd67d926b60960084da,"This matter involves repeated instances of improper professional conduct by
+David D. Brooks, a certified public accountant and audit partner of D. Brooks and Associates
+CPA’s P.A. (“DBA”) based on his multiple failures to conduct six annual audits of the financial
+statements of five public issuers in accordance with Public Company Accounting Oversight
+Board (“PCAOB”) standards. Those issuers are referred to herein as Issuer A through Issuer E
+(collectively",2777
+AAER-4614,34-107280,2026-12-21,2026,Administrative Proceeding,"[""Olusegun (Victor) Mokuolu"", ""Victor Mokuolu, CPA PLLC""]",Audit Firm or CPA,Olusegun (Victor) Mokuolu,"[""pcaob_audit_failure""]",,,50000.0,50000.0,true,false,true,"[""Section 13(a)"", ""Rule 102(e)"", ""Section 4C"", ""Rule 2-02(b) (Reg S-X)"", ""PCAOB Auditing Standards""]",https://www.sec.gov/files/litigation/admin/2026/34-107280.pdf,raw/files/AAER-4614.pdf,d0c858ed58062da3bdbd6ec33f402b6c8f63d62d06b57060ca7cc80d0eac2279,"This matter concerns improper professional conduct by Respondents in conducting
+audits and interim reviews of public issuers. Between January 1, 2022 and April 30, 2024
+(“Relevant Period”), Respondents failed to conduct annual audits and interim reviews of multiple
+issuers in accordance with Public Company Accounting Oversight Board (“PCAOB”) audit
+standards. Respondents backdated audit documentation and engaged in repeated violations of
+audit standards re",2649
+AAER-4493,LR-25950,2024-03-15,2024,Litigation Release,"[""Evoqua Water Technologies Corp."", ""Imran Parekh""]",Mixed,Evoqua Water Technologies Corp.,"[""icfr_internal_controls""]",5489.0,1342.0,40000.0,46831.0,false,false,false,"[""Section 10(b)"", ""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(5)"", ""Rule 13b2-1""]",https://www.sec.gov/enforcement-litigation/litigation-releases/lr-25950,raw/files/AAER-4493.html,b2cdc6554e3d7cb08ddc387e9d29733aeb2221be9eed7494b3f83013c27a7869,"Securities and Exchange Commission v. Evoqua Water Technologies Corp. and Imran Parekh, No. 1:23-cv-MSM-PAS (D.R.I. filed Mar. 13, 2023)",222
+AAER-4359,34-96153,2022-10-25,2022,Administrative Proceeding,"[""Scott A. Woodward, CPA""]",Audit Firm or CPA,"Scott A. Woodward, CPA","[""pcaob_audit_failure""]",21326.36,555.59,21326.36,43208.31,true,false,true,"[""Section 10(b)"", ""Rule 10b-5"", ""Rule 102(e)"", ""Section 4C""]",https://www.sec.gov/files/litigation/admin/2022/34-96153.pdf,raw/files/AAER-4359.pdf,f14aa8f0883257845706dc816913e9b072c21ebf82cc49014da4107fcd446b79,"These proceedings arise out of Respondent’s purchase of the common stock of PFSweb, Inc.
+while in the possession of material non-public information. PFSweb engaged Respondent, a
+Certified Public Accountant, in January 2021, to provide accounting services in connection with the
+possible sale of a business unit. In late June 2021, he purchased PFSweb stock, shortly before
+PFSweb disclosed the pending sale of the unit. At that time, PFSweb had notified its em",2309
+AAER-4427,34-97835,2023-07-05,2023,Administrative Proceeding,"[""Reed L. Benson, CPA""]",Audit Firm or CPA,"Reed L. Benson, CPA","[""icfr_internal_controls"", ""related_party_disclosure""]",,,40000.0,40000.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-1"", ""Rule 12b-20"", ""Section 13(b)(2)(A)""]",https://www.sec.gov/files/litigation/admin/2023/34-97835.pdf,raw/files/AAER-4427.pdf,9683c0a8de6a290dcb07b4ce64400f5708e1e072c0a29debdf0a331ef582895c,"ORDER INSTITUTING CEASE-ANDDESIST PROCEEDINGS PURSUANT TO
+SECTION 21C OF THE SECURITIES
+EXCHANGE ACT OF 1934, MAKING
+FINDINGS, AND IMPOSING A CEASEAND-DESIST ORDER",298
+AAER-4613,34-107240,2026-12-18,2026,Administrative Proceeding,"[""Cherish Jacob""]",Corporate Executive,Cherish Jacob,"[""revenue_recognition"", ""expense_or_reserve_manipulation"", ""icfr_internal_controls""]",,,40000.0,40000.0,false,true,true,"[""Section 10(b)"", ""Rule 10b-5"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Section 15(d)"", ""Section 13(b)(2)(A)"", ""Section 13(b)(5)"", ""Rule 13b2-1""]",https://www.sec.gov/files/litigation/admin/2026/34-107240.pdf,raw/files/AAER-4613.pdf,dada1ab74990b11cab99e7f713b4e3f8f5780a796b21c9b58eca5a81275e634c,"This matter involves violations of the antifraud, books and records, internal
+accounting controls and reporting provisions of the Exchange Act by Cherish Jacob, Movado
+Group, Inc.’s former Regional President, Middle East, India & Asia Pacific. While operating from
+Movado’s Dubai location, from at least 2022 through 2024, Jacob engaged in a course of conduct
+designed to overstate his region’s sales results by recognizing revenue for sales associated with
+fa",1762
+AAER-4443,34-98188,2023-08-22,2023,Administrative Proceeding,"[""Black Spade Acquisition Co""]",Corporate Executive,Black Spade Acquisition Co,"[""expense_or_reserve_manipulation""]",,,35000.0,35000.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-13""]",https://www.sec.gov/files/litigation/admin/2023/34-98188.pdf,raw/files/AAER-4443.pdf,0266243f766b6be39a67d8f5dedc0a382b55d3cf842a9aaa9040a0bf4f3e6618,"These proceedings arise out of the violation of Exchange Act Rule 12b-25, which
+requires that issuers of a security registered pursuant to Section 12 of the Exchange Act that fail to
+file timely a periodic report shall file a Form 12b-25 “Notification of Late Filing,” commonly
+known as “Form NT,” which contains, among other things, reasonable detail as to why the issuer’s
+periodic report could not be filed on time and an explanation of any anticipated, sig",1592
+AAER-4447,34-98193,2023-08-22,2023,Administrative Proceeding,"[""ReShape Lifesciences Inc.""]",Public Issuer,ReShape Lifesciences Inc.,"[""financial_reporting_other""]",,,35000.0,35000.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-13""]",https://www.sec.gov/files/litigation/admin/2023/34-98193.pdf,raw/files/AAER-4447.pdf,6054f9c693313496a2dacbddfe372d3b876fb250c858395dfe9e299c772e0865,"These proceedings arise out of the violation of Exchange Act Rule 12b-25, which
+requires that issuers of a security registered pursuant to Section 12 of the Exchange Act that fail to
+file timely a periodic report shall file a Form 12b-25 “Notification of Late Filing,” commonly
+known as “Form NT,” which contains, among other things, reasonable detail as to why the issuer’s
+periodic report could not be filed on time and an explanation of any anticipated, sig",1586
+AAER-4591,34-105275,2026-04-20,2026,Administrative Proceeding,"[""Key Tronic Corporation"", ""Brett R. Larsen, CPA"", ""Nicholas S. Fasciana""]",Mixed,Key Tronic Corporation,"[""expense_or_reserve_manipulation"", ""icfr_internal_controls""]",,,35000.0,35000.0,false,false,true,"[""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Section 13(b)(5)"", ""Rule 13b2-1""]",https://www.sec.gov/files/litigation/admin/2026/34-105275.pdf,raw/files/AAER-4591.pdf,87149e961826acf3d4db5461299eb9514a99368139ada813171454a74cf23752,"This matter concerns improper expense management at a Key Tronic
+manufacturing facility in Oakdale, Minnesota (“Oakdale”), and the company’s response to
+allegations from an internal complaint related to that facility hours before Key Tronic was
+scheduled to release quarterly earnings.
+2.
+In the first half of Key Tronic’s fiscal year 2021, approximately July 2020 to
+December 2020, Key Tronic employees at Oakdale generated false entries in the Oakdale facili",1799
+AAER-4491,34-99638,2024-02-29,2024,Administrative Proceeding,"[""Clark Schaefer Hackett & Co.""]",Audit Firm or CPA,Clark Schaefer Hackett & Co.,"[""pcaob_audit_failure"", ""auditor_independence""]",27822.0,3059.0,,30881.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-1"", ""Rule 102(e)"", ""Section 4C"", ""Rule 2-01 (Reg S-X)"", ""Rule 2-02(b) (Reg S-X)"", ""PCAOB Auditing Standards""]",https://www.sec.gov/files/litigation/admin/2024/34-99638.pdf,raw/files/AAER-4491.pdf,35eaa35beb2b9c9f707e805e990c6bc05440007ac3cbfc80434c389f46d51bba,"These proceedings arise from violations of the Commission’s auditor independence rules
+by CSH, a public accounting firm. In early 2020, when Lordstown Motors Corp. (“Lordstown”)
+was a private company, CSH audited Lordstown’s 2019 financial statements under Generally
+Accepted Audit Standards (“GAAS”), and during the same engagement, provided the company
+with non-audit services by assisting management in preparing the financial statements and
+performing book",2513
+AAER-4461,34-98499,2023-09-25,2023,Administrative Proceeding,"[""Michael D. Messina, CPA""]",Audit Firm or CPA,"Michael D. Messina, CPA","[""pcaob_audit_failure"", ""related_party_disclosure""]",,,30000.0,30000.0,true,false,true,"[""Rule 102(e)"", ""Section 4C"", ""Rule 2-02(b) (Reg S-X)"", ""PCAOB Auditing Standards""]",https://www.sec.gov/files/litigation/admin/2023/34-98499.pdf,raw/files/AAER-4461.pdf,1796ef1d8e17e8a62e4b49effa8fda5b235d59d7789dda16faafaac7ed3110cb,"This matter involves violations of the federal securities laws and improper
+professional conduct by Respondent Messina in conducting multi-year audits of Ault Alliance, Inc.
+(“AAI”). AAI retained Marcum LLP (“Marcum”) to audit its financial statements for the fiscal
+years ended December 31, 2016 through 2020. Messina was the engagement quality review
+(”EQR”) partner for the aforementioned audits.
+2.
+Messina did not perform an adequate engagement quality re",2632
+AAER-4560,"34-102231, IA-6828",2025-01-17,2025,Administrative Proceeding,"[""Jeffery Q. Johnson, CPA""]",Audit Firm or CPA,"Jeffery Q. Johnson, CPA","[""revenue_recognition"", ""pcaob_audit_failure"", ""auditor_independence""]",,,30000.0,30000.0,true,false,true,"[""Rule 102(e)"", ""Section 4C"", ""Rule 2-01 (Reg S-X)""]",https://www.sec.gov/files/litigation/admin/2025/34-102231.pdf,raw/files/AAER-4560.pdf,b6c81e394568d695a6775a1a13dd84c94eecd39583af7fdb6eebced6f0f7abb2,"This proceeding arises out of Respondent’s failure to comply with the Commission’s auditor
+independence rules. Respondent, as engagement partner at BKD, LLP (“BKD”), violated
+Regulation S-X’s independence requirements when he audited private fund financial statements
+that he had previously prepared, thereby causing the funds’ SEC-registered investment adviser to
+violate Section 206(4) of the Advisers Act and Rule 206(4)-2 thereunder (the “Custody Rule”) fo",2531
+AAER-4599,34-106274,2026-09-03,2026,Administrative Proceeding,"[""Paul Frenkiel""]",Corporate Executive,Paul Frenkiel,"[""expense_or_reserve_manipulation"", ""icfr_internal_controls"", ""pcaob_audit_failure""]",,,30000.0,30000.0,false,false,true,"[""Section 13(a)"", ""Rule 13a-1"", ""Rule 12b-20""]",https://www.sec.gov/files/litigation/admin/2026/34-106274.pdf,raw/files/AAER-4599.pdf,47cae44bb68f7ba85930cf873395ac1f2c0f8ed69e37cd8cf955b234ed9d2d84,"This matter involves the improper filing of an annual report on Form 10-K by Paul
+Frenkiel, while he served as the Chief Financial Officer of The Bancorp, Inc. (“Bancorp”). On
+March 3, 2025, Frenkiel directed that Bancorp file its annual report on Form 10-K for the fiscal
+year ended December 31, 2024, which represented that the audit of the company’s financial
+statements had been completed and included purported audit opinions and consents from
+Bancorp’s c",1766
+AAER-4416,"33-11201, 34-97650",2023-06-05,2023,Administrative Proceeding,"[""Maeve M. Duska""]",Corporate Executive,Maeve M. Duska,"[""revenue_recognition"", ""icfr_internal_controls""]",9816.0,1933.0,15000.0,26749.0,false,false,true,"[""Section 17(a)"", ""Section 13(a)"", ""Rule 13a-1"", ""Rule 13a-11"", ""Rule 13a-13"", ""Rule 12b-20"", ""Section 13(b)(2)(A)"", ""Section 13(b)(2)(B)"", ""Rule 13b2-1""]",https://www.sec.gov/files/litigation/admin/2023/33-11201.pdf,raw/files/AAER-4416.pdf,116c199b803c8314439a505f9f52a08f42f41479ba5d1603bfe880451b08255b,"This matter arises from Maeve M. Duska’s role in the improper revenue recognition
+practices by USA Technologies, Inc., the predecessor entity of Cantaloupe, Inc., (“USAT”),
+between the fourth quarter fiscal year-end (“FY”) 2017 and second quarter-end FY 2018. As a
+result, USAT, a Malvern, Pennsylvania-based manufacturer and distributor of cashless payment
+devices, filed with the Commission materially misstated financial statements in its annual,
+quarterly,",1767

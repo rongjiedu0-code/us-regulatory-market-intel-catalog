@@ -1,0 +1,443 @@
+{
+  "generated_at_utc": "2026-12-27T11:38:18.890327+00:00",
+  "total_bundles": 23,
+  "bundles": [
+    {
+      "slug": "b2b-cfpb-intel",
+      "title": "US CFPB Consumer Finance, Bank & Fintech Enforcement Intelligence DB",
+      "vertical": "Banking, Private Capital & Financial Enforcement",
+      "total_records": 1448,
+      "primary_table": "cfpb_actions",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-cfpb-intel_sample_pack.zip",
+      "zip_bytes": 57808,
+      "zip_sha256": "5d555ae4929a1509cecc5271a08b565138c6ceb8f2e25760b6b416e268140e8d",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-clinicaltrials-intel",
+      "title": "US ClinicalTrials.gov Industry Phase 2/3 Pipeline & Catalyst Intelligence DB",
+      "vertical": "Healthcare, Pharma & Biotech",
+      "total_records": 41165,
+      "primary_table": "trials",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-clinicaltrials-intel_sample_pack.zip",
+      "zip_bytes": 58209,
+      "zip_sha256": "74f33d47a864795c6361c67f2c401891e8918587de9f99a590fecccfbecc52ae",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-cms-drugspending-intel",
+      "title": "US CMS Medicare Part D & Part B Drug Spending × FDA Patent Cliff DB",
+      "vertical": "Healthcare, Pharma & Biotech",
+      "total_records": 21754,
+      "primary_table": "unified_blockbuster_drugs",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-cms-drugspending-intel_sample_pack.zip",
+      "zip_bytes": 42354,
+      "zip_sha256": "a64f0cadf96b43960b59edad29c799a264a9d57b538e79f298984ada0cbec913",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-cms-hospitals-intel",
+      "title": "US CMS Hospital Quality, HRRP Readmission & HACRP Penalty Distress DB",
+      "vertical": "Healthcare, Pharma & Biotech",
+      "total_records": 31505,
+      "primary_table": "hospitals_master",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-cms-hospitals-intel_sample_pack.zip",
+      "zip_bytes": 32042,
+      "zip_sha256": "d8a43ffc65a7d26329ed4a4b815c9dc28f54a591f3f968af29161bf9adf5343c",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-cpsc-intel",
+      "title": "US CPSC Consumer Product Recalls, Hazards, Injuries & Retailer Links DB",
+      "vertical": "Aviation, Auto, Consumer & Workplace Safety",
+      "total_records": 8461,
+      "primary_table": "cpsc_recalls",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-cpsc-intel_sample_pack.zip",
+      "zip_bytes": 141283,
+      "zip_sha256": "5254f848406908136e1452b6c8930dc5693fa65eaf134894ae834e9f7fcf2f31",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-epa-intel",
+      "title": "US EPA Federal Environmental Enforcement, Penalties & SEP Remediation DB",
+      "vertical": "Trade Sanctions, Privacy & Environmental Enforcement",
+      "total_records": 3507,
+      "primary_table": "epa_cases",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-epa-intel_sample_pack.zip",
+      "zip_bytes": 38067,
+      "zip_sha256": "1bf79c2149c9360a54d342de1206931730627b49304e096957a4fe215d69f541",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-faa-ad-intel",
+      "title": "US FAA Airworthiness Directives (AD), OEM Reliability & Fleet Cost DB",
+      "vertical": "Aviation, Auto, Consumer & Workplace Safety",
+      "total_records": 3195,
+      "primary_table": "directives",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-faa-ad-intel_sample_pack.zip",
+      "zip_bytes": 89436,
+      "zip_sha256": "c046eff671d2183b16a2259b394fb5805a1fc0ee7733154121e425d3ad95cd62",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-fda-510k-intel",
+      "title": "US FDA 510(k) MedTech Clearances, AI/ML & Surgical Robotics DB",
+      "vertical": "Healthcare, Pharma & Biotech",
+      "total_records": 31464,
+      "primary_table": "clearances",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-fda-510k-intel_sample_pack.zip",
+      "zip_bytes": 37457,
+      "zip_sha256": "099b86a136afa171bd523baf3d8dc324f4caf718b0785515917706cdff6f65bc",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-fda-intel",
+      "title": "US FDA Warning Letters, cGMP Violations & Recall Enforcement Links DB",
+      "vertical": "Healthcare, Pharma & Biotech",
+      "total_records": 1877,
+      "primary_table": "warning_letters",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-fda-intel_sample_pack.zip",
+      "zip_bytes": 31434,
+      "zip_sha256": "f3f16421e5afbacbaf47ad388bb94849b7f1711f2a5ae44de53a7fd5fa3e73c7",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-fda-orangebook-intel",
+      "title": "US FDA Orange Book Patent Cliffs, Exclusivities & Generic Competition DB",
+      "vertical": "Healthcare, Pharma & Biotech",
+      "total_records": 81414,
+      "primary_table": "nda_loe_calendar",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-fda-orangebook-intel_sample_pack.zip",
+      "zip_bytes": 24733,
+      "zip_sha256": "dd453dd394114755a16b824bae02b14389aaba317fd4357dd0a67af9aa54c4d6",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-fdic-banks-intel",
+      "title": "US FDIC Bank Call Reports, CRE Concentration, Uninsured Deposits & M&A DB",
+      "vertical": "Banking, Private Capital & Financial Enforcement",
+      "total_records": 28924,
+      "primary_table": "banks_latest",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-fdic-banks-intel_sample_pack.zip",
+      "zip_bytes": 71818,
+      "zip_sha256": "fb7f116e5cfb021a0e9991eaf6c0c034dd1944857139be9fbf064d288716bea4",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-ftc-intel",
+      "title": "US FTC Privacy, AI, Dark Patterns & Consumer Protection Orders DB",
+      "vertical": "Trade Sanctions, Privacy & Environmental Enforcement",
+      "total_records": 794,
+      "primary_table": "enforcement_cases",
+      "sample_rows": 96,
+      "zip_path": "sample_zips/b2b-ftc-intel_sample_pack.zip",
+      "zip_bytes": 43348,
+      "zip_sha256": "3439269a22e804a4a28781f1b3a8e920089a37502659e95bb8fdb58a037dd1fc",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-govcon-intel",
+      "title": "US Federal GovCon IT, AI, Cybersecurity & Cloud Prime Contracts DB",
+      "vertical": "Federal GovCon & Deep-Tech Capital",
+      "total_records": 11700,
+      "primary_table": "govcon_awards",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-govcon-intel_sample_pack.zip",
+      "zip_bytes": 37001,
+      "zip_sha256": "86a2f00fead26acac4c6d2f3b81de7e471143bd0ed1f8d173940dda03dfd807c",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-hipaa-intel",
+      "title": "US HHS OCR HIPAA Breach Enforcement, CAPs & Financial Settlements DB",
+      "vertical": "Healthcare, Pharma & Biotech",
+      "total_records": 1292,
+      "primary_table": "hipaa_actions",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-hipaa-intel_sample_pack.zip",
+      "zip_bytes": 43309,
+      "zip_sha256": "e006351ff54b086ec104d7bc7e4a279383c02a36161a9a7c0df97611ada86e35",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-nhtsa-intel",
+      "title": "US NHTSA Deduplicated Vehicle Recalls, EV Battery, ADAS & OTA Remedy DB",
+      "vertical": "Aviation, Auto, Consumer & Workplace Safety",
+      "total_records": 23419,
+      "primary_table": "nhtsa_recalls",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-nhtsa-intel_sample_pack.zip",
+      "zip_bytes": 58491,
+      "zip_sha256": "3b43166c8c01112b0403b7b3770c2dabd9a7b330cc0b0dbeec631a01b8d1c89e",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-nih-sbir-intel",
+      "title": "US NIH SBIR/STTR Non-Dilutive Biotech & MedTech Grant Intelligence DB",
+      "vertical": "Healthcare, Pharma & Biotech",
+      "total_records": 17162,
+      "primary_table": "sbir_awards",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-nih-sbir-intel_sample_pack.zip",
+      "zip_bytes": 47711,
+      "zip_sha256": "10f2a83699e6314bab3acfb42629090a02c5a4933ef55497eca91f6371dad3d1",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-noaa-catrisk-intel",
+      "title": "US NOAA Storm Events County-Level Catastrophe & P&C Insurance Loss DB",
+      "vertical": "Climate, Catastrophe & P&C Insurance Risk",
+      "total_records": 549845,
+      "primary_table": "storm_events",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-noaa-catrisk-intel_sample_pack.zip",
+      "zip_bytes": 24972,
+      "zip_sha256": "dd186766217b22635867a20d1876d1ea24b2e69854dab19b14cfa984d4c8744e",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-nsf-sbir-intel",
+      "title": "US NSF SBIR/STTR Deep-Tech Commercial Startup Grants Intelligence DB",
+      "vertical": "Federal GovCon & Deep-Tech Capital",
+      "total_records": 5075,
+      "primary_table": "sbir_awards",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-nsf-sbir-intel_sample_pack.zip",
+      "zip_bytes": 37239,
+      "zip_sha256": "8d4bc62de8b9ddcc9fae78400ad6cc76097f335d576df1e2adb67c5d58aa25a1",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-ofac-intel",
+      "title": "US Treasury OFAC Sanctions Enforcement, Penalties & Aggravating Factors DB",
+      "vertical": "Trade Sanctions, Privacy & Environmental Enforcement",
+      "total_records": 1552,
+      "primary_table": "enforcement_actions",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-ofac-intel_sample_pack.zip",
+      "zip_bytes": 51725,
+      "zip_sha256": "807cabeb02e78e7b98276c80a75e5dc6e52e11486244f2287ba5cc2c310c6da8",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-osha-intel",
+      "title": "US OSHA Severe Injury Intelligence, Employer Rollups & NAICS Benchmarks DB",
+      "vertical": "Aviation, Auto, Consumer & Workplace Safety",
+      "total_records": 63011,
+      "primary_table": "osha_incidents",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-osha-intel_sample_pack.zip",
+      "zip_bytes": 50639,
+      "zip_sha256": "ab5e73cfbd9edf68d8c55a1bd15d5bb39c6d84cbfc9c352369406277c90ab557",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-sec-aaer-intel",
+      "title": "US SEC Accounting & Auditing Enforcement Releases (AAER) Intelligence DB",
+      "vertical": "Banking, Private Capital & Financial Enforcement",
+      "total_records": 2053,
+      "primary_table": "aaer_actions",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-sec-aaer-intel_sample_pack.zip",
+      "zip_bytes": 62001,
+      "zip_sha256": "55782d5183930a4cf73fbf1f421c50bd7b22dd72d5ea55f196fba4cb9805e3f8",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-sec-formd-intel",
+      "title": "US SEC Form D Private Placements, Fund Flows & Placement Agents DB",
+      "vertical": "Banking, Private Capital & Financial Enforcement",
+      "total_records": 65956,
+      "primary_table": "formd_offerings",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-sec-formd-intel_sample_pack.zip",
+      "zip_bytes": 23312,
+      "zip_sha256": "1a96e5c12706db5e51f337c15c941cc44fc6e3ba05cc77dcf7c143e8ad9ca5d3",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    },
+    {
+      "slug": "b2b-sec-intel",
+      "title": "US SEC Item 1.05 Material Cybersecurity Incident Disclosures DB",
+      "vertical": "Banking, Private Capital & Financial Enforcement",
+      "total_records": 270,
+      "primary_table": "incidents",
+      "sample_rows": 100,
+      "zip_path": "sample_zips/b2b-sec-intel_sample_pack.zip",
+      "zip_bytes": 54231,
+      "zip_sha256": "5bd2824d4fcde52d70431b04134d69d2058c4d24ef4fad98c22fa6bb6be93497",
+      "files": [
+        "README.md",
+        "PRICING_AND_LICENSE.md",
+        "DATA_DICTIONARY.md",
+        "SAMPLE_BUYER_REPORT.md",
+        "sample_100_rows.csv",
+        "sample_100_rows.parquet"
+      ]
+    }
+  ]
+}
